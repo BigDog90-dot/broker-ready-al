@@ -1,0 +1,36 @@
+name: build-icons-and-pages
+# One-time helper: the push tools used to create this repo are text-only, so the PNG icons were sent as base64 text
+# (icons-src/icons.json). This job decodes them into icons/*.png and commits them. It also tries to enable GitHub Pages.
+on:
+  push:
+    paths: ['icons-src/**', '.github/workflows/icons.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode icons
+        run: |
+          python3 - <<'PY'
+          import base64, json, os
+          os.makedirs('icons', exist_ok=True)
+          for name, b64 in json.load(open('icons-src/icons.json')).items():
+              open('icons/' + name, 'wb').write(base64.b64decode(b64))
+              print('wrote', name)
+          PY
+      - name: Commit icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icons
+          git diff --cached --quiet && echo "no icon changes" || (git commit -m "Add PNG icons decoded from icons-src/icons.json" && git push)
+      - name: Try to enable GitHub Pages (main, root)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages" -f "source[branch]=main" -f "source[path]=/" || echo "Pages enable via GITHUB_TOKEN not permitted"

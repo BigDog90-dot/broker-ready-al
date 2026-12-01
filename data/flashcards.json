@@ -1,0 +1,409 @@
+{
+ "topics": [
+  "Agency and RECAD",
+  "Licensing and status",
+  "Trust funds",
+  "Discipline and violations",
+  "Recovery Fund",
+  "Property, title and foreclosure",
+  "2025 changes"
+ ],
+ "cards": [
+  {
+   "id": "F01",
+   "topic": "Agency and RECAD",
+   "term": "RECAD",
+   "definition": "The Real Estate Consumers Agency and Disclosure Act (Ala. Code 34-27-80 to -88). It sets Alabama's brokerage relationships and the written disclosure licensees give consumers.",
+   "tip": "Know it as the law behind the RECAD form, the office policy and brokerage agreements.",
+   "source": "Ala. Code §§ 34-27-80 to -88; Ala. Admin. Code r. 790-X-3-.13",
+   "changedIn2025": false
+  },
+  {
+   "id": "F02",
+   "topic": "Agency and RECAD",
+   "term": "RECAD form (Real Estate Brokerage Services Disclosure)",
+   "definition": "The mandatory written form, written by AREC and the same for every company, describing single agent, designated single agent, dual agent and transaction facilitator.",
+   "tip": "Give it as soon as reasonably possible, at least before any brokerage service such as showing. Signature is encouraged, not required; if declined, note it on the form.",
+   "source": "Ala. Code § 34-27-82(c), (h); r. 790-X-3-.13(2)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F03",
+   "topic": "Agency and RECAD",
+   "term": "Single agent",
+   "definition": "A licensee engaged by and representing only one party in a transaction, either the buyer's agent or the seller's agent, under a written agency agreement.",
+   "tip": "Owes the client loyalty, disclosure of material facts, confidentiality, accounting and reasonable skill and care.",
+   "source": "Ala. Code § 34-27-81(14); § 34-27-85",
+   "changedIn2025": false
+  },
+  {
+   "id": "F04",
+   "topic": "Agency and RECAD",
+   "term": "Designated single agent",
+   "definition": "When two or more licensees under the same qualifying broker have agency agreements with different parties in the same deal, the qualifying broker may designate each as a single agent for his or her own client.",
+   "tip": "Designation must be in writing and made as soon as reasonably possible. A designated single agent is NOT a dual agent. Separate branches: only the company qualifying broker may designate.",
+   "source": "Ala. Code § 34-27-82(g); r. 790-X-3-.13 form text; AREC Designated Single Agency whitepaper",
+   "changedIn2025": true
+  },
+  {
+   "id": "F05",
+   "topic": "Agency and RECAD",
+   "term": "Limited consensual dual agent (ABOLISHED)",
+   "definition": "The old Alabama term for dual agency. Act 2025-380 (effective Oct 1, 2025) did away with limited consensual dual agency.",
+   "tip": "Today dual agency exists only when ONE licensee, with the informed written consent of all parties, represents both buyer and seller in the same transaction.",
+   "source": "AREC whitepaper 'Understanding Designated Single Agency'; Ala. Code § 34-27-81(8); § 34-27-85(c)",
+   "changedIn2025": true
+  },
+  {
+   "id": "F06",
+   "topic": "Agency and RECAD",
+   "term": "Dual agent",
+   "definition": "One licensee who, with the informed written consent of all parties, represents both the seller and the buyer in the same transaction once all have signed the consent.",
+   "tip": "Consent must be prior, written and informed. Two agents at one company are designated single agents, not dual agents.",
+   "source": "Ala. Code § 34-27-81(8); § 34-27-85(c)",
+   "changedIn2025": true
+  },
+  {
+   "id": "F07",
+   "topic": "Agency and RECAD",
+   "term": "Transaction facilitator (formerly transaction broker)",
+   "definition": "A licensee who assists one or more parties without being their agent, fiduciary or advocate. Act 2025-380 renamed 'transaction broker'; the law treats the two terms as the same.",
+   "tip": "Duties are limited to those in section 34-27-84. It is the default status until a written agency agreement is signed.",
+   "source": "Ala. Code § 34-27-81(16); § 34-27-82(b), (f); AREC summary of Act 2025-380",
+   "changedIn2025": true
+  },
+  {
+   "id": "F08",
+   "topic": "Agency and RECAD",
+   "term": "Default status before an agency agreement",
+   "definition": "At initial contact, and until a broker enters a written agency agreement, a licensee is a transaction facilitator and not the consumer's agent.",
+   "tip": "Agency is never assumed or implied. It needs a written bilateral agency agreement signed by licensee and consumer.",
+   "source": "Ala. Code § 34-27-82(b)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F09",
+   "topic": "Agency and RECAD",
+   "term": "Client vs. customer",
+   "definition": "A client has an agency agreement with the broker. A customer receives brokerage services but is not a client.",
+   "tip": "Customers still get honesty, reasonable care and confidentiality, but not fiduciary loyalty.",
+   "source": "Ala. Code § 34-27-81(5), (7); § 34-27-84",
+   "changedIn2025": false
+  },
+  {
+   "id": "F10",
+   "topic": "Agency and RECAD",
+   "term": "Brokerage agreement",
+   "definition": "A specific written agreement between a company and a consumer stating the services to be provided and any compensation. It includes agency agreements and transaction facilitator agreements.",
+   "tip": "A written brokerage agreement is required before listing for sale or submitting an offer for compensation, but not just to show a property.",
+   "source": "Ala. Code § 34-27-81(3); § 34-27-82(e)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F11",
+   "topic": "Agency and RECAD",
+   "term": "Agency disclosure office policy",
+   "definition": "A written policy every qualifying broker must adopt listing the brokerage services a licensee may offer or accept.",
+   "tip": "Explain it to licensees at least once a year; keep each licensee's signed acknowledgment for three years. Give consumers the policy with the RECAD.",
+   "source": "Ala. Code § 34-27-83; § 34-27-82(c)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F12",
+   "topic": "Agency and RECAD",
+   "term": "Material fact",
+   "definition": "A fact of significance to a reasonable party that affects the decision to enter a real estate contract.",
+   "tip": "A client's agent must disclose material facts known to the agent that the client cannot discover by reasonable investigation. There is no duty to discover them.",
+   "source": "Ala. Code § 34-27-81(11); § 34-27-85(a)(2)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F13",
+   "topic": "Agency and RECAD",
+   "term": "Sub-agency (removed)",
+   "definition": "Act 2025-380 removed 'sub-agency' from the statute.",
+   "tip": "If a question offers sub-agent as a current Alabama relationship, it is outdated.",
+   "source": "AREC summary of Act 2025-380",
+   "changedIn2025": true
+  },
+  {
+   "id": "F14",
+   "topic": "Licensing and status",
+   "term": "Qualifying broker (QB)",
+   "definition": "A broker under whom a company, branch or sole proprietorship is licensed, who is responsible for supervising the company and all licensees there. 'Principal broker' elsewhere means the same.",
+   "tip": "Must be licensed in Alabama, brokerage must be the principal business, and must be able to supervise full time. Responsible to AREC and the public for every licensee, and liable to injured parties.",
+   "source": "Ala. Code § 34-27-34(a); § 34-27-2(a)(14)-(15)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F15",
+   "topic": "Licensing and status",
+   "term": "Associate broker",
+   "definition": "Any licensed broker other than a qualifying broker.",
+   "tip": "Works under a qualifying broker; may not accept compensation for licensed acts from anyone except that qualifying broker.",
+   "source": "Ala. Code § 34-27-2(a)(1); § 34-27-36(b)(14)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F16",
+   "topic": "Licensing and status",
+   "term": "Branch office license",
+   "definition": "Each separate location of a company needs its own company or branch license, supervised by a qualifying broker licensed at that address.",
+   "tip": "A person may be qualifying broker at only one location. Branch and company QBs share equal responsibility.",
+   "source": "Ala. Code § 34-27-32(h)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F17",
+   "topic": "Licensing and status",
+   "term": "Temporary qualifying broker",
+   "definition": "If a QB dies or becomes disabled, the company license becomes invalid. Within 30 days it may designate someone to apply as temporary QB.",
+   "tip": "Company may operate under the temporary QB for no more than six months after the license issues.",
+   "source": "Ala. Code § 34-27-32(l)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F18",
+   "topic": "Licensing and status",
+   "term": "Reciprocal license",
+   "definition": "For a licensee holding a current license in another state. Requires a certificate of licensure and at least six hours of approved Alabama coursework, then passing the Alabama exam.",
+   "tip": "Reciprocal applicants skip the full exam and the temporary license process.",
+   "source": "Ala. Code § 34-27-32(c)(1); Pearson VUE AL Candidate Handbook #093300",
+   "changedIn2025": false
+  },
+  {
+   "id": "F19",
+   "topic": "Licensing and status",
+   "term": "License period and expiration",
+   "definition": "A license period runs October 1 to midnight September 30 of its final year.",
+   "tip": "Renewal on time by August 31; Sept 1-30 is renewable with a penalty; miss Sept 30 and the license goes inactive Oct 1.",
+   "source": "Ala. Code § 34-27-2(a)(10); § 34-27-35(g), (i)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F20",
+   "topic": "Licensing and status",
+   "term": "Inactive license",
+   "definition": "A license held at the Commission and not usable. No act requiring a license may be done under it.",
+   "tip": "Inactive licenses are renewed the same way as active ones. First activation in a license period needs 15 hours of approved CE.",
+   "source": "Ala. Code § 34-27-32(k); § 34-27-35(i); r. 790-X-2-.13",
+   "changedIn2025": false
+  },
+  {
+   "id": "F21",
+   "topic": "Licensing and status",
+   "term": "Place of business and sign",
+   "definition": "A company or broker must maintain a place of business, identified by a sign showing the company name as licensed.",
+   "tip": "Exterior sign where permitted; otherwise an interior sign. Licenses are displayed at the place of business.",
+   "source": "Ala. Code § 34-27-32(g); r. 790-X-2-.07; § 34-27-35(a)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F22",
+   "topic": "Licensing and status",
+   "term": "Team",
+   "definition": "Two or more licensees in the same company who work together and hold themselves out as a distinct group.",
+   "tip": "The team leader is designated with the QB and keeps a member list for the QB. The QB cannot delegate QB duties. A person may be on only one team.",
+   "source": "Ala. Code § 34-27-2(a)(18); § 34-27-39",
+   "changedIn2025": true
+  },
+  {
+   "id": "F23",
+   "topic": "Trust funds",
+   "term": "Trust account",
+   "definition": "A separate federally insured account in an Alabama financial institution holding funds that belong to others.",
+   "tip": "The QB must be a customer of the bank and a signer on every trust account.",
+   "source": "Ala. Code § 34-27-36(b)(8)b; r. 790-X-3-.03(1)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F24",
+   "topic": "Trust funds",
+   "term": "Commingling",
+   "definition": "Mixing money belonging to others with the licensee's own funds.",
+   "tip": "A listed violation, along with failing to account for or remit others' money in a reasonable time.",
+   "source": "Ala. Code § 34-27-36(b)(8)a",
+   "changedIn2025": false
+  },
+  {
+   "id": "F25",
+   "topic": "Trust funds",
+   "term": "Earnest money deposit timing",
+   "definition": "Cash is deposited immediately. A check is deposited when the contract says, or when the offer becomes a contract if the contract is silent.",
+   "tip": "Salespersons turn trust funds over to the QB immediately.",
+   "source": "r. 790-X-3-.03(2)-(3)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F26",
+   "topic": "Trust funds",
+   "term": "Disbursing trust funds",
+   "definition": "Disburse within 7 business days of consummation. If a deal terminates or the parties disagree, disburse only by written agreement of all parties or court order.",
+   "tip": "Interpleader (depositing with the court) is permitted.",
+   "source": "r. 790-X-3-.03(5), (7)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F27",
+   "topic": "Discipline and violations",
+   "term": "Formal complaint and hearing",
+   "definition": "AREC staff may investigate on their own or on a verified written complaint. If probable cause is found, a formal complaint is filed and a hearing is held.",
+   "tip": "The Commission notifies the licensee and the QB in writing about the complaint and its disposition.",
+   "source": "Ala. Code § 34-27-36(a), (e), (f)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F28",
+   "topic": "Discipline and violations",
+   "term": "Penalties",
+   "definition": "Fine of $100 to $5,000 per violation, required education, public reprimand, or suspension or revocation.",
+   "tip": "Act 2025-380 raised the maximum fine from $2,500 to $5,000.",
+   "source": "Ala. Code § 34-27-36(a)(2); AREC summary of Act 2025-380",
+   "changedIn2025": true
+  },
+  {
+   "id": "F29",
+   "topic": "Discipline and violations",
+   "term": "Cease and desist order",
+   "definition": "An order from the executive director, after probable cause, to someone acting without a license.",
+   "tip": "Becomes final 15 days after service unless the accused requests a hearing.",
+   "source": "Ala. Code § 34-27-36(d)(1)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F30",
+   "topic": "Discipline and violations",
+   "term": "Rehearing",
+   "definition": "An application for rehearing must be filed within 30 days of notice of the final decision.",
+   "tip": "If the Commission does not act within 30 days, the application is deemed denied.",
+   "source": "Ala. Code § 34-27-37(d)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F31",
+   "topic": "Discipline and violations",
+   "term": "Appeal of a Commission decision",
+   "definition": "Notice of appeal to circuit court within 30 days of the final order, with a $200 appeal bond. Review is on the record, without a jury.",
+   "tip": "An appeal is not an automatic stay; the court may stay the decision.",
+   "source": "Ala. Code § 34-27-38",
+   "changedIn2025": false
+  },
+  {
+   "id": "F32",
+   "topic": "Discipline and violations",
+   "term": "Net listing",
+   "definition": "A listing that sets a net price for the owner, with the excess going to the broker as commission.",
+   "tip": "A broker may not accept one in Alabama.",
+   "source": "Ala. Code § 34-27-36(b)(19)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F33",
+   "topic": "Discipline and violations",
+   "term": "'Prominently' in advertising",
+   "definition": "A salesperson's or associate broker's ad must show the QB's or company's name prominently, in a font equal to or larger than any other name, text or logo (other than 'for sale' or 'for lease').",
+   "tip": "Applies to the QB as well: the QB may not allow ads without the company name.",
+   "source": "Ala. Code § 34-27-36(b)(15)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F34",
+   "topic": "Discipline and violations",
+   "term": "Latent defect disclosure",
+   "definition": "A licensee may not fail to disclose a known latent structural or other significant defect that a reasonable person would weigh in buying or leasing.",
+   "tip": "Even though the seller is under caveat emptor, the licensee's duty is higher.",
+   "source": "Ala. Code § 34-27-36(b)(3)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F35",
+   "topic": "Recovery Fund",
+   "term": "Recovery Fund",
+   "definition": "An AREC fund paying actual damages (not interest or court costs) to an aggrieved party for a licensee's violation in Alabama, after a judgment.",
+   "tip": "Caps: $25,000 per transaction and $50,000 per licensee.",
+   "source": "Ala. Code § 34-27-31(a), (b)(2)-(3), (e)(3)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F36",
+   "topic": "Recovery Fund",
+   "term": "Recovery Fund exclusions",
+   "definition": "The fund is not obligated for a licensee acting for himself or a spouse, child or parent on their own property, for inactive licensees, or for timeshare marketing.",
+   "tip": "Self-dealing is not covered.",
+   "source": "Ala. Code § 34-27-31(b)(1)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F37",
+   "topic": "Property, title and foreclosure",
+   "term": "Caveat emptor",
+   "definition": "'Let the buyer beware.' For used homes Alabama has no statutory seller disclosure form and sellers generally need not volunteer defects.",
+   "tip": "Exceptions: fiduciary relationship, known material health or safety defect the buyer can't readily see, and a buyer's direct question.",
+   "source": "Moore v. Prudential Residential Servs., 849 So. 2d 914 (Ala. 2002); Ala. Code § 6-5-102",
+   "changedIn2025": false
+  },
+  {
+   "id": "F38",
+   "topic": "Property, title and foreclosure",
+   "term": "Title theory state",
+   "definition": "A mortgage passes legal title to the lender; the borrower keeps the equity of redemption. When the debt is paid, title returns to the borrower.",
+   "tip": "Contrast with lien theory states.",
+   "source": "Trauner v. Lowrey, 369 So. 2d 531 (Ala. 1979); Ala. Code § 35-10-26 as cited there",
+   "changedIn2025": false
+  },
+  {
+   "id": "F39",
+   "topic": "Property, title and foreclosure",
+   "term": "Statutory redemption after foreclosure",
+   "definition": "Persons listed in the statute may redeem within 180 days of the sale for residential property with a homestead exemption claimed that tax year, or one year for all other property.",
+   "tip": "For homestead property the period starts with the required notice, but never runs past one year after foreclosure.",
+   "source": "Ala. Code § 6-5-248(b), (h)",
+   "changedIn2025": false
+  },
+  {
+   "id": "F40",
+   "topic": "Property, title and foreclosure",
+   "term": "Power-of-sale foreclosure notice",
+   "definition": "Notice of sale is published once a week for three successive weeks in a newspaper in the county where the land lies.",
+   "tip": "Non-judicial foreclosure under a power of sale. Do not memorize a total day count.",
+   "source": "Ala. Code § 35-10-13",
+   "changedIn2025": false
+  },
+  {
+   "id": "F41",
+   "topic": "Property, title and foreclosure",
+   "term": "Class III property",
+   "definition": "The class assessed at 10% of market value: agricultural, forest, residential (owner-occupied single-family) and historic property.",
+   "tip": "Not a 'homestead class.' Class I utilities 30%, Class II other 20%, Class IV cars and pickups 15%.",
+   "source": "Ala. Code § 40-8-1",
+   "changedIn2025": false
+  },
+  {
+   "id": "F42",
+   "topic": "2025 changes",
+   "term": "Act 2025-59 (eff. April 18, 2025)",
+   "definition": "Changed RECAD practice: RECAD before any brokerage service, with the office policy at the same time, and a signed brokerage agreement before an offer (buyer) or listing (seller).",
+   "tip": "Property management stays outside RECAD. The three documents may be combined.",
+   "source": "AREC 'Changes Made to RECAD by Act 2025-59'; Ala. Code § 34-27-82",
+   "changedIn2025": true
+  },
+  {
+   "id": "F43",
+   "topic": "2025 changes",
+   "term": "Act 2025-380 (eff. Oct 1, 2025)",
+   "definition": "Created designated single agency, limited dual agency to one licensee, removed sub-agency, renamed transaction broker, raised the maximum fine to $5,000 and added team rules.",
+   "tip": "The Feb 2026 state outline reflects these terms.",
+   "source": "AREC 'Act 2025-380 (HB382): A Summary'; Ala. Code §§ 34-27-36, -39, -81, -82",
+   "changedIn2025": true
+  },
+  {
+   "id": "F44",
+   "topic": "2025 changes",
+   "term": "Act 2025-379 (eff. Oct 1, 2028)",
+   "definition": "Rewrites the education path for licensure and for schools. Not yet in effect.",
+   "tip": "Do not use it for today's exam answers.",
+   "source": "AREC 'Act 2025-379 (HB225): A Summary'",
+   "changedIn2025": false
+  }
+ ]
+}

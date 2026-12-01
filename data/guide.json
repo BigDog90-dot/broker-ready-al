@@ -1,0 +1,422 @@
+{
+ "cheats": [
+  {
+   "id": "exam",
+   "title": "The broker exam itself",
+   "items": [
+    {
+     "text": "National portion: 80 scored items, 2.5 hours. State portion: 40 scored items, 1 hour. 3.5 hours total.",
+     "bold": "80 / 2.5 hrs + 40 / 1 hr",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025)"
+    },
+    {
+     "text": "Passing score is a scaled 70. Scaled scores are not percent correct.",
+     "bold": "scaled 70",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025) (Score Explanation)"
+    },
+    {
+     "text": "Fail one or both parts and you retake the entire exam within the 6-month authorization.",
+     "bold": "retake the entire exam",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025) (Step 1; Retaking the Exam)"
+    },
+    {
+     "text": "Broker exam fee: $73 per attempt, paid to Pearson VUE at reservation.",
+     "bold": "$73",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025) (Available Exams table)"
+    },
+    {
+     "text": "Broker topic counts follow the BROKER outline: e.g., Contracts and Agency 15, Practice 12, Violations 12, RECAD 5.",
+     "bold": "broker outline counts",
+     "source": "Pearson VUE content outlines #093301 (national eff. Apr 1, 2025; state eff. Feb 1, 2026)"
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "title": "Land and math numbers",
+   "items": [
+    {
+     "text": "1 acre = 43,560 square feet. Memorize it; it is not given at the test center.",
+     "bold": "43,560 sq ft",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025) (math notes)"
+    },
+    {
+     "text": "1 mile = 5,280 feet. Also not given at the test center.",
+     "bold": "5,280 ft",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025) (math notes)"
+    },
+    {
+     "text": "Proration questions will tell you 360 vs 365 days and who owns the day of closing.",
+     "bold": "the question tells you",
+     "source": "Pearson VUE AL Real Estate Candidate Handbook #093300 (Aug 2024, fee updates Aug 1, 2025) (math notes)"
+    },
+    {
+     "text": "1 section = 640 acres = 1 square mile; a township is 36 sections.",
+     "bold": "640 acres; 36 sections",
+     "source": "Rectangular (government) survey system, general principle"
+    },
+    {
+     "text": "Value = NOI / cap rate. Lower cap rate means higher value.",
+     "bold": "V = I / R",
+     "source": "Income approach, general principle"
+    },
+    {
+     "text": "9 sq ft = 1 sq yd; 27 cu ft = 1 cu yd.",
+     "bold": "9 and 27",
+     "source": "Unit conversion"
+    }
+   ]
+  },
+  {
+   "id": "foreclosure",
+   "title": "Foreclosure and redemption (Alabama)",
+   "items": [
+    {
+     "text": "Alabama is a title theory state: a mortgage passes legal title to the lender; the borrower keeps the equity of redemption.",
+     "bold": "title theory",
+     "source": "Trauner v. Lowrey, 369 So. 2d 531 (Ala. 1979); Baldwin Mut. Ins. Co. v. Henderson, 580 So. 2d 574 (Ala. 1991)"
+    },
+    {
+     "text": "Power-of-sale (non-judicial) foreclosure notice is published once a week for three successive weeks in a newspaper in the county where the land lies.",
+     "bold": "once a week for 3 successive weeks",
+     "source": "Ala. Code § 35-10-13"
+    },
+    {
+     "text": "Statutory redemption after the sale: 180 days for residential property with a homestead exemption claimed that tax year; one year for all other property.",
+     "bold": "180 days homestead / 1 year other",
+     "source": "Ala. Code § 6-5-248(b) (as amended by Act 2015-79)"
+    },
+    {
+     "text": "For homestead foreclosures, the lender mails a redemption-rights notice at least 30 days before the sale; redemption can never run later than one year after foreclosure.",
+     "bold": "30 days before; never past 1 year",
+     "source": "Ala. Code § 6-5-248(h)"
+    },
+    {
+     "text": "Typical start-to-finish foreclosure timeline (often quoted as 60-90 days)",
+     "needsReview": true,
+     "note": "Secondary sources only; the statute sets notice steps, not a total timeline. Number left out."
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "title": "Property tax",
+   "items": [
+    {
+     "text": "Class III property (agricultural, forest, residential owner-occupied single-family, historic) is assessed at 10% of market value.",
+     "bold": "Class III = 10%",
+     "source": "Ala. Code § 40-8-1(a)"
+    },
+    {
+     "text": "Other classes: Class I utilities 30%, Class II all other property 20%, Class IV private cars and pickups 15%.",
+     "bold": "30 / 20 / 15",
+     "source": "Ala. Code § 40-8-1(a)"
+    },
+    {
+     "text": "Alabama's average effective property tax rate",
+     "needsReview": true,
+     "note": "Brief cited about 0.42%; that is a third-party estimate that changes yearly. Number left out until a source is chosen."
+    }
+   ]
+  },
+  {
+   "id": "recad",
+   "title": "RECAD delivery timing",
+   "items": [
+    {
+     "text": "Give the Real Estate Brokerage Services Disclosure (RECAD) as soon as reasonably possible and before any confidential information is disclosed.",
+     "bold": "as soon as reasonably possible",
+     "source": "Ala. Code § 34-27-82(c); Ala. Admin. Code r. 790-X-3-.13(2)"
+    },
+    {
+     "text": "At the latest, before providing any brokerage service, including showing a property. A seller's agent holding an open house is not required to give it to visiting buyers.",
+     "bold": "before any brokerage service, incl. showing",
+     "source": "Ala. Code § 34-27-82(c)"
+    },
+    {
+     "text": "Give the company's agency disclosure office policy (types of services, how compensated) with it.",
+     "bold": "office policy with RECAD",
+     "source": "Ala. Code § 34-27-82(c); AREC 'Changes Made to RECAD by Act 2025-59'"
+    },
+    {
+     "text": "Consumer signature is not required; if they decline, note it on the form.",
+     "bold": "signature not required",
+     "source": "Ala. Admin. Code r. 790-X-3-.13(2)"
+    },
+    {
+     "text": "Not required for rental or property management, or with corporations, LLCs, partnerships, trusts or governmental entities.",
+     "bold": "PM and entities exempt",
+     "source": "Ala. Code § 34-27-82(c)-(d)"
+    },
+    {
+     "text": "Signed brokerage agreement required before listing or submitting an offer for compensation; not required just to show.",
+     "bold": "agreement before list or offer",
+     "source": "Ala. Code § 34-27-82(e)"
+    }
+   ]
+  },
+  {
+   "id": "trust",
+   "title": "Trust account rules",
+   "items": [
+    {
+     "text": "Funds of others go in a separate federally insured account at a financial institution located in Alabama.",
+     "bold": "federally insured, in Alabama",
+     "source": "Ala. Code § 34-27-36(b)(8)b; r. 790-X-3-.03(1)"
+    },
+    {
+     "text": "The qualifying broker must be a customer of that institution and a signer on every trust account.",
+     "bold": "QB is a signer",
+     "source": "Ala. Admin. Code r. 790-X-3-.03(1)"
+    },
+    {
+     "text": "Salespersons and associate brokers turn trust funds over to the qualifying broker immediately.",
+     "bold": "immediately to the QB",
+     "source": "Ala. Admin. Code r. 790-X-3-.03(2)"
+    },
+    {
+     "text": "Cash is deposited immediately. A check is deposited when the contract says, or, if silent, when the offer becomes a contract.",
+     "bold": "cash now; check at contract",
+     "source": "Ala. Admin. Code r. 790-X-3-.03(3)"
+    },
+    {
+     "text": "Disburse within 7 business days of consummation. If the deal fails or there is a dispute: only by written agreement of all parties or court order (interpleader allowed).",
+     "bold": "7 business days",
+     "source": "Ala. Admin. Code r. 790-X-3-.03(5), (7)"
+    },
+    {
+     "text": "Commercial lease deposits: itemized refund or accounting within 60 calendar days of termination and possession.",
+     "bold": "60 calendar days",
+     "source": "Ala. Admin. Code r. 790-X-3-.03(6)(b)"
+    },
+    {
+     "text": "Keep records of funds of others for at least 3 years. Commingling is a violation.",
+     "bold": "3 years",
+     "source": "Ala. Code § 34-27-36(b)(8)a, c"
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "title": "Qualifying broker duties",
+   "items": [
+    {
+     "text": "Must be licensed in Alabama, with real estate brokerage as principal business, able to supervise licensees full time.",
+     "bold": "full-time supervision",
+     "source": "Ala. Code § 34-27-34(a)(1)"
+    },
+    {
+     "text": "Responsible to the Commission and the public for every licensee under them, and liable to injured parties for their violations.",
+     "bold": "responsible to AREC and public",
+     "source": "Ala. Code § 34-27-34(a)(2)"
+    },
+    {
+     "text": "Can be qualifying broker at only one location; for more than one company only with written consent, filed with AREC, same company address.",
+     "bold": "one location",
+     "source": "Ala. Code § 34-27-32(h)-(i)"
+    },
+    {
+     "text": "On death or disability of the QB, the company may designate a temporary QB within 30 days; it may operate no more than six months under that license.",
+     "bold": "30 days / 6 months",
+     "source": "Ala. Code § 34-27-32(l)"
+    },
+    {
+     "text": "Supervision failures include no orientation for new licensees, unreviewed contracts and forms, poor trust fund oversight, and non-compliant ads.",
+     "bold": "orientation, forms, funds, ads",
+     "source": "Ala. Admin. Code r. 790-X-3-.15"
+    },
+    {
+     "text": "Keep transaction files 3 years; explain the agency office policy yearly and keep signed acknowledgments 3 years.",
+     "bold": "3 years",
+     "source": "Ala. Code § 34-27-36(b)(30); § 34-27-83"
+    },
+    {
+     "text": "Teams: the team leader is designated with the QB, keeps a member list for the QB, and the QB cannot delegate QB duties; one team per person; ads need a team member's name, the company name, 'team' or 'group', and QB written OK.",
+     "bold": "QB keeps duties",
+     "source": "Ala. Code § 34-27-39 (Act 2025-380)"
+    }
+   ]
+  },
+  {
+   "id": "recovery",
+   "title": "Recovery Fund basics",
+   "items": [
+    {
+     "text": "Pays actual damages (not interest or court costs) for licensee violations in Alabama, after a judgment.",
+     "bold": "after a judgment",
+     "source": "Ala. Code § 34-27-31(a), (e)(3)"
+    },
+    {
+     "text": "Caps: $25,000 per transaction (all claimants), $50,000 total per licensee.",
+     "bold": "$25,000 / $50,000",
+     "source": "Ala. Code § 34-27-31(b)(2)-(3)"
+    },
+    {
+     "text": "Not covered: licensee acting for self or spouse, child or parent on their own property; inactive licensees; timeshare marketing.",
+     "bold": "self-dealing not covered",
+     "source": "Ala. Code § 34-27-31(b)(1)"
+    },
+    {
+     "text": "$30 Recovery Fund fee with an original license; a $30 assessment is ordered if the fund drops below $500,000.",
+     "bold": "$30; $500,000 floor",
+     "source": "Ala. Code § 34-27-31(c)-(d)"
+    },
+    {
+     "text": "Claimant notifies AREC by certified mail when the lawsuit is filed.",
+     "bold": "certified mail at filing",
+     "source": "Ala. Code § 34-27-31(e)(1)"
+    },
+    {
+     "text": "If paid out, the licensee's licenses may be terminated and must be repaid with 12% interest; bankruptcy does not erase this.",
+     "bold": "repay + 12%",
+     "source": "Ala. Code § 34-27-31(e)(6)"
+    }
+   ]
+  },
+  {
+   "id": "discipline",
+   "title": "Discipline, renewal and deadlines",
+   "items": [
+    {
+     "text": "Fines: $100 to $5,000 per violation, plus education, public reprimand, or suspension or revocation.",
+     "bold": "$100 to $5,000",
+     "source": "Ala. Code § 34-27-36(a)(2) (fine max raised by Act 2025-380)"
+    },
+    {
+     "text": "Rehearing request: within 30 days of notice; no ruling in 30 days means denied.",
+     "bold": "30 days",
+     "source": "Ala. Code § 34-27-37(d)"
+    },
+    {
+     "text": "Appeal: within 30 days of the final order to circuit court, with a $200 appeal bond; the appeal is not an automatic stay.",
+     "bold": "30 days; $200 bond",
+     "source": "Ala. Code § 34-27-38"
+    },
+    {
+     "text": "Renewal on time by August 31; September 1-30 adds a $150 penalty; licenses expire midnight September 30; renewable within 12 months, then lapsed.",
+     "bold": "Aug 31 / $150 / Sept 30",
+     "source": "Ala. Code § 34-27-35(g), (i)"
+    },
+    {
+     "text": "Continuing education: 15 hours by September 30 of the final year of the license period.",
+     "bold": "15 hours",
+     "source": "Ala. Code § 34-27-35(j)"
+    },
+    {
+     "text": "Address changes: written notice to AREC within 30 days.",
+     "bold": "30 days",
+     "source": "Ala. Code § 34-27-35(h)"
+    },
+    {
+     "text": "Bad check to AREC: 30 days to fix or the license goes inactive; 6 months unpaid and it lapses.",
+     "bold": "30 days / 6 months",
+     "source": "Ala. Code § 34-27-36(g) (Act 2025-380)"
+    }
+   ]
+  }
+ ],
+ "law": [
+  {
+   "id": "caveat",
+   "title": "Caveat emptor (buyer beware)",
+   "status": "verified",
+   "body": "For used (not new) homes, Alabama courts apply caveat emptor: the seller generally has no duty to volunteer defects. Exceptions: a fiduciary relationship, a known material defect affecting health or safety that the buyer cannot readily see, and a buyer's direct question, which must be answered truthfully. There is no state-mandated seller disclosure form.",
+   "examTip": "Licensees are held to a higher standard than sellers: failing to disclose a known latent structural or other significant defect to a buyer is a license law violation.",
+   "sources": [
+    "Moore v. Prudential Residential Servs., 849 So. 2d 914 (Ala. 2002)",
+    "Ala. Code § 6-5-102",
+    "Ala. Code § 34-27-36(b)(3)"
+   ]
+  },
+  {
+   "id": "dual",
+   "title": "Dual agency (formerly 'limited consensual dual agent')",
+   "status": "changed",
+   "body": "Act 2025-380 (effective Oct 1, 2025) did away with 'limited consensual dual agency.' Dual agency now exists only when ONE licensee represents both buyer and seller in the same transaction, with the informed written consent of all parties.",
+   "examTip": "If a question uses the old term, think: one individual licensee, both sides, written informed consent from everyone.",
+   "sources": [
+    "Ala. Code § 34-27-81(8); § 34-27-85(c)",
+    "AREC whitepaper 'Understanding Designated Single Agency' (Sept 2025)",
+    "AREC summary of Act 2025-380"
+   ]
+  },
+  {
+   "id": "designated",
+   "title": "Designated single agency (new in 2025)",
+   "status": "verified",
+   "body": "When two or more licensees under the same qualifying broker represent different parties in the same deal, the qualifying broker may designate them as single agents for their own clients. The designation must be in writing and made as soon as reasonably possible. A designated single agent is not a dual agent.",
+   "examTip": "Licensees at separate branches: only the company qualifying broker can designate. Same branch: the branch or company QB can.",
+   "sources": [
+    "Ala. Code § 34-27-82(g)",
+    "Ala. Admin. Code r. 790-X-3-.13 (RECAD form text)",
+    "AREC Designated Single Agency whitepaper"
+   ]
+  },
+  {
+   "id": "facilitator",
+   "title": "Transaction facilitator (formerly 'transaction broker')",
+   "status": "changed",
+   "body": "A licensee who assists one or more parties without being their agent, fiduciary or advocate. Act 2025-380 renamed 'transaction broker' to 'transaction facilitator'; the law treats the two terms as the same. Until a written agency agreement is signed, a licensee is a transaction facilitator by default.",
+   "examTip": "No signed agency agreement means no agency. The default is transaction facilitator.",
+   "sources": [
+    "Ala. Code § 34-27-81(16); § 34-27-82(b)",
+    "AREC summary of Act 2025-380"
+   ]
+  },
+  {
+   "id": "title",
+   "title": "Title theory state",
+   "status": "verified",
+   "body": "In Alabama, signing a mortgage passes legal title to the lender while the borrower keeps the equity of redemption. When the debt is paid, legal title returns to the borrower.",
+   "examTip": "Pair it with power-of-sale (non-judicial) foreclosure and the statutory redemption periods.",
+   "sources": [
+    "Trauner v. Lowrey, 369 So. 2d 531 (Ala. 1979)",
+    "Stewart v. AmSouth Mortg. Co. (Ala. Civ. App. 1995)"
+   ]
+  },
+  {
+   "id": "recadform",
+   "title": "The RECAD form",
+   "status": "verified",
+   "body": "RECAD is the Real Estate Consumer's Agency and Disclosure Act. AREC writes one mandatory form that all companies use. It describes single agent, designated single agent, dual agent and transaction facilitator. Give it as soon as reasonably possible, and at least before any brokerage service, including showing. The consumer's signature is encouraged but not required.",
+   "examTip": "Each offer to purchase must show a representation disclosure clause stating each licensee's role: agent, dual agent, or transaction facilitator.",
+   "sources": [
+    "Ala. Code §§ 34-27-80 to -88",
+    "Ala. Admin. Code r. 790-X-3-.13",
+    "AREC RECAD form (rev. 09/19/2025)"
+   ]
+  },
+  {
+   "id": "act59",
+   "title": "Act 2025-59 (effective April 18, 2025)",
+   "status": "verified",
+   "body": "Changed RECAD practice. Give RECAD before any brokerage service, give the company's agency disclosure office policy at the same time, and have a signed brokerage agreement before submitting an offer (buyer side) or listing (seller side). Property management is still outside RECAD, though property management companies still need an office policy.",
+   "examTip": "Three documents: RECAD, office policy, brokerage agreement. They may be combined into one document.",
+   "sources": [
+    "AREC 'Changes Made to RECAD by Act 2025-59'",
+    "Ala. Code § 34-27-82(c), (e)"
+   ]
+  },
+  {
+   "id": "act380",
+   "title": "Act 2025-380 (effective October 1, 2025)",
+   "status": "verified",
+   "body": "Created designated single agency and limited dual agency to one licensee with informed written consent. Removed sub-agency. Renamed transaction broker to transaction facilitator. Raised the maximum fine to $5,000 per count. Added team rules (§ 34-27-39). Lets licensees use any branch office of their company. Limits out-of-state co-brokerage agreements.",
+   "examTip": "The Feb 2026 state outline is the first one built after these changes, so expect the new terms.",
+   "sources": [
+    "AREC 'Act 2025-380 (HB382): A Summary'",
+    "Ala. Code §§ 34-27-36, -39, -81, -82"
+   ]
+  },
+  {
+   "id": "act379",
+   "title": "Heads-up: Act 2025-379 (effective October 1, 2028)",
+   "status": "info",
+   "body": "Rewrites the education path (broker basics course, professional development course after the exam, and more). It is not in effect until Oct 1, 2028, so study current law for the 2026 exam.",
+   "examTip": "Do not mix 2028 education rules into today's answers.",
+   "sources": [
+    "AREC 'Act 2025-379 (HB225): A Summary'"
+   ]
+  }
+ ]
+}

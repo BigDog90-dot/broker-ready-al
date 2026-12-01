@@ -1,0 +1,3836 @@
+[
+ {
+  "id": "N1-001",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A tenant who runs a bakery bolted commercial ovens to the floor of the leased space. When the lease ends, the ovens are best classified as:",
+  "choices": [
+   "Trade fixtures the tenant may remove before the lease ends",
+   "Emblements",
+   "Real property by annexation that cannot be removed",
+   "Fixtures that belong to the landlord"
+  ],
+  "answer": 0,
+  "why": "Items a tenant installs for business use are trade fixtures, removable by the tenant before the lease expires.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.A",
+  "reviewed": false
+ },
+ {
+  "id": "N1-002",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A seller removes a built-in chandelier before closing without mentioning it in the contract. The buyer objects. Which test most strongly supports the buyer?",
+  "choices": [
+   "Emblements always convey with the land",
+   "A bill of sale is required for any light fixture",
+   "Method of attachment and adaptation show it is a fixture that conveys",
+   "The chandelier is personal property because it can be unscrewed"
+  ],
+  "answer": 2,
+  "why": "Courts use method of attachment, adaptation and intent; a wired-in chandelier is a fixture that conveys unless excluded in the contract.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.A",
+  "reviewed": false
+ },
+ {
+  "id": "N1-003",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Annual crops planted and cultivated by a tenant farmer are called:",
+  "choices": [
+   "Fixtures",
+   "Appurtenances",
+   "Easements in gross",
+   "Emblements"
+  ],
+  "answer": 3,
+  "why": "Emblements are annual crops produced by labor; they are treated as personal property of the person who planted them.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.A",
+  "reviewed": false
+ },
+ {
+  "id": "N1-004",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A legal description reads: 'the NE 1/4 of the SW 1/4 of Section 12.' How many acres is that parcel?",
+  "choices": [
+   "10",
+   "160",
+   "80",
+   "40"
+  ],
+  "answer": 3,
+  "why": "A section is 640 acres; 1/4 of 1/4 = 640 x 1/4 x 1/4 = 40 acres.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.C; 640 acres per section (rectangular survey system)",
+  "reviewed": false
+ },
+ {
+  "id": "N1-005",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A neighbor has walked across Lot B for 25 years to reach a lake, openly and without permission. Which interest may the neighbor be able to claim, depending on state law?",
+  "choices": [
+   "License",
+   "Easement appurtenant by express grant",
+   "Encroachment",
+   "Easement by prescription"
+  ],
+  "answer": 3,
+  "why": "Open, notorious, continuous, adverse use for the statutory period can create a prescriptive easement.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.2",
+  "reviewed": false
+ },
+ {
+  "id": "N1-006",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A homeowner's new fence sits 2 feet onto the neighbor's lot. What does a survey most likely reveal, and what is the risk to a buyer of either lot?",
+  "choices": [
+   "A lis pendens",
+   "An encroachment that can cloud title and should be resolved before closing",
+   "An easement in gross; no title risk",
+   "A license that ends at sale"
+  ],
+  "answer": 1,
+  "why": "An improvement extending onto another's land is an encroachment, a title issue discovered by survey.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.C.2, I.D.2.c",
+  "reviewed": false
+ },
+ {
+  "id": "N1-007",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A city rezones a parcel from residential to commercial, but an existing house may stay as is. The house is a:",
+  "choices": [
+   "Variance",
+   "Nonconforming use",
+   "Spot zoning",
+   "Conditional use permit"
+  ],
+  "answer": 1,
+  "why": "A use that was legal before a zoning change and is allowed to continue is a legal nonconforming use.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.1.b",
+  "reviewed": false
+ },
+ {
+  "id": "N1-008",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The government's power to take private property for public use with just compensation is:",
+  "choices": [
+   "Eminent domain",
+   "Taxation",
+   "Escheat",
+   "Police power"
+  ],
+  "answer": 0,
+  "why": "Eminent domain is the taking power; condemnation is the process and just compensation is required.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.1.a",
+  "reviewed": false
+ },
+ {
+  "id": "N2-001",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Three investors take title with equal shares and the right of survivorship, all acquired in one deed at the same time. They hold title as:",
+  "choices": [
+   "Tenants by the entirety",
+   "Joint tenants",
+   "Severalty owners",
+   "Tenants in common"
+  ],
+  "answer": 1,
+  "why": "Joint tenancy requires the four unities (time, title, interest, possession) and carries the right of survivorship.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.1",
+  "reviewed": false
+ },
+ {
+  "id": "N2-002",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Two joint tenants own a lot. One sells her interest to a third party. What is the result?",
+  "choices": [
+   "The remaining owner automatically owns 100%",
+   "The buyer becomes a joint tenant with survivorship",
+   "The buyer holds as tenant in common with the remaining owner",
+   "The sale is void"
+  ],
+  "answer": 2,
+  "why": "Conveying a joint tenant's interest breaks the unities for that share; the buyer takes as a tenant in common.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.1",
+  "reviewed": false
+ },
+ {
+  "id": "N2-003",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which deed gives the grantee the greatest protection?",
+  "choices": [
+   "Bargain and sale deed without covenants",
+   "General warranty deed",
+   "Quitclaim deed",
+   "Special warranty deed"
+  ],
+  "answer": 1,
+  "why": "A general warranty deed carries full covenants of title that cover the entire chain of title.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.B.2",
+  "reviewed": false
+ },
+ {
+  "id": "N2-004",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer receives a deed but fails to record it. Later the seller deeds the same land to a second buyer who pays value, has no notice, and records first. In a race-notice jurisdiction, who usually prevails?",
+  "choices": [
+   "Neither; the deeds cancel out",
+   "The second buyer, who took without notice and recorded first",
+   "The seller",
+   "The first buyer, because the first deed was delivered first"
+  ],
+  "answer": 1,
+  "why": "Recording gives constructive notice; an unrecorded deed is vulnerable to a later good-faith purchaser who records first.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.B.4.a",
+  "reviewed": false
+ },
+ {
+  "id": "N2-005",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A property is conveyed 'to Ana for life, then to Ben.' Ben's interest is a:",
+  "choices": [
+   "Reversion",
+   "Life estate pur autre vie",
+   "Leasehold",
+   "Remainder"
+  ],
+  "answer": 3,
+  "why": "A future interest that passes to a third party when the life estate ends is a remainder.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.2.c",
+  "reviewed": false
+ },
+ {
+  "id": "N2-006",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A title search shows an unreleased mortgage from 1994 that the seller says was paid off. What is the best way to deliver marketable title?",
+  "choices": [
+   "Give a quitclaim deed",
+   "Ignore it because it is old",
+   "Buy an owner's title policy with an exception for it and close",
+   "Obtain and record a release (satisfaction) from the lender or pursue a quiet title action"
+  ],
+  "answer": 3,
+  "why": "An unreleased lien is a cloud on title; a recorded release or quiet title action clears it.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.B.4.c-d",
+  "reviewed": false
+ },
+ {
+  "id": "N2-007",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A month-to-month residential lease that renews automatically until notice is given is a(n):",
+  "choices": [
+   "Estate at will",
+   "Estate for years",
+   "Periodic estate",
+   "Estate at sufferance"
+  ],
+  "answer": 2,
+  "why": "A periodic tenancy (period to period) continues for successive periods until proper notice.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.3.a",
+  "reviewed": false
+ },
+ {
+  "id": "N3-001",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An appraiser values a single-family home using recent nearby sales and adjusts each comparable. If a comparable has a pool the subject lacks, the adjustment is:",
+  "choices": [
+   "Added to the comparable's price",
+   "Applied to the subject's price",
+   "Subtracted from the comparable's price",
+   "Ignored"
+  ],
+  "answer": 2,
+  "why": "Adjust the comparable toward the subject: comparable better means subtract (CBS).",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.1",
+  "reviewed": false
+ },
+ {
+  "id": "N3-002",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A home next to a newly built highway interchange loses value because of noise. This is best classified as:",
+  "choices": [
+   "Deferred maintenance",
+   "Physical deterioration, curable",
+   "External (economic) obsolescence",
+   "Functional obsolescence"
+  ],
+  "answer": 2,
+  "why": "Loss caused by factors outside the property line is external or economic obsolescence, generally incurable.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.2.b",
+  "reviewed": false
+ },
+ {
+  "id": "N3-003",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A house has one bathroom for five bedrooms, which buyers in the area reject. This loss in value is:",
+  "choices": [
+   "Physical deterioration",
+   "External obsolescence",
+   "Economic life",
+   "Functional obsolescence"
+  ],
+  "answer": 3,
+  "why": "Poor design or layout that the market dislikes is functional obsolescence.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.2.b",
+  "reviewed": false
+ },
+ {
+  "id": "N3-004",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which appraisal approach is usually given the most weight for a 30-year-old church or public library?",
+  "choices": [
+   "Sales comparison",
+   "Income capitalization",
+   "Gross rent multiplier",
+   "Cost approach"
+  ],
+  "answer": 3,
+  "why": "Special-purpose properties rarely sell or produce income, so the cost approach is most reliable.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.2",
+  "reviewed": false
+ },
+ {
+  "id": "N3-005",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An investor compares two apartment buildings with the same net operating income. Building A sells at a 6% cap rate and Building B at an 8% cap rate. Which statement is correct?",
+  "choices": [
+   "They have the same value",
+   "B has the higher value",
+   "A has the lower value",
+   "A has the higher value because value = NOI / cap rate"
+  ],
+  "answer": 3,
+  "why": "Value = NOI / cap rate; a lower cap rate produces a higher value for the same NOI.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.3",
+  "reviewed": false
+ },
+ {
+  "id": "N3-006",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The principle that a buyer will pay no more for a property than the cost of acquiring an equally desirable substitute is:",
+  "choices": [
+   "Contribution",
+   "Conformity",
+   "Substitution",
+   "Highest and best use"
+  ],
+  "answer": 2,
+  "why": "Substitution underlies the sales comparison approach.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.A.3",
+  "reviewed": false
+ },
+ {
+  "id": "N3-007",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A broker prepares a broker price opinion (BPO) for a lender. Which statement is accurate?",
+  "choices": [
+   "A BPO estimates price and may not be represented as an appraisal",
+   "Only appraisers may estimate price",
+   "A BPO may be used for any federally related loan",
+   "A BPO is the same as a certified appraisal"
+  ],
+  "answer": 0,
+  "why": "A BPO is a price estimate by a licensee; it is not an appraisal and should not be presented as one.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C",
+  "reviewed": false
+ },
+ {
+  "id": "N3-008",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Market value and market price differ when:",
+  "choices": [
+   "The buyer and seller are typically motivated and informed",
+   "The property is exposed to the open market for a reasonable time",
+   "The sale is between related parties under pressure",
+   "Payment is in cash"
+  ],
+  "answer": 2,
+  "why": "Market value assumes an arm's-length sale; a forced or related-party sale can produce a price different from value.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.A.1",
+  "reviewed": false
+ },
+ {
+  "id": "N4-001",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A contract that has no legal force from the start, such as a contract to commit an illegal act, is:",
+  "choices": [
+   "Unenforceable",
+   "Executory",
+   "Void",
+   "Voidable"
+  ],
+  "answer": 2,
+  "why": "Void contracts lack an essential element, such as a legal purpose, and have no effect.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.B",
+  "reviewed": false
+ },
+ {
+  "id": "N4-002",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A 17-year-old signs a purchase agreement for a lot. The contract is:",
+  "choices": [
+   "Illegal",
+   "Voidable by the minor",
+   "Fully enforceable",
+   "Void"
+  ],
+  "answer": 1,
+  "why": "Contracts with minors are generally voidable at the minor's option.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.B",
+  "reviewed": false
+ },
+ {
+  "id": "N4-003",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A seller receives an offer and changes the closing date before signing. Legally, the seller has:",
+  "choices": [
+   "Made a counteroffer that rejects the original offer",
+   "Created an option",
+   "Accepted the offer",
+   "Created a binding contract with the changed date"
+  ],
+  "answer": 0,
+  "why": "Any change to an offer is a counteroffer, which terminates the original offer.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.1",
+  "reviewed": false
+ },
+ {
+  "id": "N4-004",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A buyer's offer says it stays open until Friday at 5 p.m. On Thursday the buyer texts the listing agent withdrawing it, before the seller accepts. Result?",
+  "choices": [
+   "The offer stays open until Friday",
+   "The buyer forfeits earnest money",
+   "The seller may accept on Friday anyway",
+   "The withdrawal is effective because the offer was not yet accepted"
+  ],
+  "answer": 3,
+  "why": "An offeror may revoke any time before acceptance is communicated unless consideration was paid to hold it open (an option).",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.1, IV.D.6",
+  "reviewed": false
+ },
+ {
+  "id": "N4-005",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which type of listing allows the owner to sell the property personally without owing a commission, but pays one broker if any broker procures a buyer?",
+  "choices": [
+   "Exclusive right-to-sell",
+   "Exclusive agency",
+   "Open listing",
+   "Net listing"
+  ],
+  "answer": 1,
+  "why": "Exclusive agency gives one broker the agency but lets the owner sell personally without paying.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.B.1.a",
+  "reviewed": false
+ },
+ {
+  "id": "N4-006",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer signs a contract; before closing, which interest does the buyer hold?",
+  "choices": [
+   "Legal title",
+   "An easement",
+   "Equitable title",
+   "A leasehold"
+  ],
+  "answer": 2,
+  "why": "Under a sales contract the buyer has equitable title until the deed transfers legal title.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.3",
+  "reviewed": false
+ },
+ {
+  "id": "N4-007",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A contract has a financing contingency. The buyer is denied the loan despite applying in good faith and gives timely notice. The most likely outcome:",
+  "choices": [
+   "Buyer forfeits earnest money as liquidated damages",
+   "Buyer may terminate and recover earnest money per the contract",
+   "Broker keeps the deposit as commission",
+   "Seller may sue for specific performance"
+  ],
+  "answer": 1,
+  "why": "A properly invoked contingency allows termination without default under the contract's terms.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.4",
+  "reviewed": false
+ },
+ {
+  "id": "N4-008",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The statute of frauds requires which of the following to be in writing to be enforceable?",
+  "choices": [
+   "An offer to show property",
+   "A contract for the sale of real estate",
+   "A one-month oral lease",
+   "A verbal referral between brokers"
+  ],
+  "answer": 1,
+  "why": "Contracts for the sale of an interest in land must be in writing to be enforceable.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.C.7",
+  "reviewed": false
+ },
+ {
+  "id": "N4-009",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An agency relationship ends automatically in which situation?",
+  "choices": [
+   "The listing is entered in the MLS",
+   "The broker hires a new assistant",
+   "The seller lowers the price",
+   "The listed house is destroyed by fire"
+  ],
+  "answer": 3,
+  "why": "Destruction of the property terminates the agency by operation of law.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.F",
+  "reviewed": false
+ },
+ {
+  "id": "N4-010",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A listing agent learns the seller will accept $20,000 less than list. The agent's duty of confidentiality to the seller means:",
+  "choices": [
+   "The agent may hint at it",
+   "The agent must tell the buyer's agent",
+   "The agent must tell all buyers",
+   "The agent may not reveal it without the seller's permission"
+  ],
+  "answer": 3,
+  "why": "Confidential information about the client's bargaining position must be kept confidential.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.G",
+  "reviewed": false
+ },
+ {
+  "id": "N4-011",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "The phrase 'time is of the essence' in a contract means:",
+  "choices": [
+   "Closing must be within 30 days",
+   "Deadlines are flexible",
+   "Only the buyer must meet deadlines",
+   "Performance must occur by the stated dates or the party is in breach"
+  ],
+  "answer": 3,
+  "why": "It makes stated dates material terms; missing them is a breach.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.C.8",
+  "reviewed": false
+ },
+ {
+  "id": "N5-001",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Two competing brokerages agree to charge the same commission rate. This is:",
+  "choices": [
+   "Market allocation, which is legal",
+   "Price fixing, an antitrust violation",
+   "Legal if in writing",
+   "Allowed for MLS members"
+  ],
+  "answer": 1,
+  "why": "Agreements among competitors on commission rates are illegal price fixing under the Sherman Act.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.D; Sherman Antitrust Act, 15 U.S.C. § 1",
+  "reviewed": false
+ },
+ {
+  "id": "N5-002",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Two brokers agree that one will work only north of the river and the other only south. This is:",
+  "choices": [
+   "Steering",
+   "Blockbusting",
+   "Market allocation (an antitrust violation)",
+   "Legal territory planning"
+  ],
+  "answer": 2,
+  "why": "Dividing markets among competitors is illegal market allocation.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.D; 15 U.S.C. § 1",
+  "reviewed": false
+ },
+ {
+  "id": "N5-003",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An agent tells a buyer, 'You'd feel more at home in another neighborhood,' based on the buyer's religion. This is:",
+  "choices": [
+   "Puffing",
+   "Redlining",
+   "Steering",
+   "Blockbusting"
+  ],
+  "answer": 2,
+  "why": "Channeling buyers toward or away from areas based on a protected class is steering.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.C; Fair Housing Act, 42 U.S.C. § 3604",
+  "reviewed": false
+ },
+ {
+  "id": "N5-004",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which is NOT a protected class under the federal Fair Housing Act?",
+  "choices": [
+   "National origin",
+   "Familial status",
+   "Source of income",
+   "Disability (handicap)"
+  ],
+  "answer": 2,
+  "why": "The federal classes are race, color, religion, sex, handicap, familial status and national origin; source of income is not one.",
+  "source": "General real estate principle; 42 U.S.C. § 3604",
+  "reviewed": false
+ },
+ {
+  "id": "N5-005",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An agent who is not an attorney drafts a complex land trust document for a client. The main risk is:",
+  "choices": [
+   "Antitrust",
+   "Commingling",
+   "Redlining",
+   "Unauthorized practice of law"
+  ],
+  "answer": 3,
+  "why": "Preparing legal documents beyond filling in approved forms risks the unauthorized practice of law.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.A.2",
+  "reviewed": false
+ },
+ {
+  "id": "N5-006",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A property manager collects a tenant's security deposit. Proper handling requires:",
+  "choices": [
+   "Giving it to the owner in cash",
+   "Holding it in the office safe",
+   "Depositing it in a trust or escrow account per law and the management agreement",
+   "Depositing it in the manager's operating account"
+  ],
+  "answer": 2,
+  "why": "Funds of others belong in a trust account; mixing them with business funds is commingling.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.B.3",
+  "reviewed": false
+ },
+ {
+  "id": "N5-007",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A broker's licensee keeps going to unlisted homes with 'Be Rich, Sell Now, Values Are Dropping Because New Neighbors Are Moving In' flyers aimed at a protected class. This is:",
+  "choices": [
+   "Blockbusting (panic peddling)",
+   "Puffing",
+   "Legal prospecting",
+   "Steering"
+  ],
+  "answer": 0,
+  "why": "Inducing sales by claims about entry of a protected class is blockbusting.",
+  "source": "General real estate principle; 42 U.S.C. § 3604(e)",
+  "reviewed": false
+ },
+ {
+  "id": "N5-008",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A licensee who works under a broker and is paid by commission only, sets her own hours and has a written agreement saying she is not an employee, is usually treated for federal tax purposes as:",
+  "choices": [
+   "A statutory nonemployee (independent contractor)",
+   "An employee",
+   "A subagent",
+   "A partner"
+  ],
+  "answer": 0,
+  "why": "Under IRC § 3508, licensed real estate agents paid on output with a written contract are statutory nonemployees.",
+  "source": "General real estate principle; 26 U.S.C. § 3508",
+  "reviewed": false
+ },
+ {
+  "id": "N6-001",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "For housing built before 1978, the seller must give buyers a lead-based paint disclosure and, unless waived, how many days to conduct a lead inspection?",
+  "choices": [
+   "7",
+   "10",
+   "30",
+   "3"
+  ],
+  "answer": 1,
+  "why": "Federal rules give purchasers a 10-day opportunity (or agreed period) for a lead risk assessment.",
+  "source": "General real estate principle; 42 U.S.C. § 4852d; 24 CFR Part 35 Subpart A",
+  "reviewed": false
+ },
+ {
+  "id": "N6-002",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A radioactive gas that seeps from soil into basements and is a leading cause of lung cancer is:",
+  "choices": [
+   "Radon",
+   "Carbon monoxide",
+   "Formaldehyde",
+   "Asbestos"
+  ],
+  "answer": 0,
+  "why": "Radon is a naturally occurring radioactive gas; testing and mitigation are common.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VI.B.b",
+  "reviewed": false
+ },
+ {
+  "id": "N6-003",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A buyer's lender requires flood insurance. What most likely triggered this?",
+  "choices": [
+   "The property is in a special flood hazard area and the loan is federally backed or regulated",
+   "The appraisal was below price",
+   "The house is older than 1978",
+   "The seller declined a home warranty"
+  ],
+  "answer": 0,
+  "why": "Federally regulated loans on property in a special flood hazard area require flood insurance.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VI.B.e",
+  "reviewed": false
+ },
+ {
+  "id": "N6-004",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Under CERCLA (Superfund), liability for cleanup of hazardous waste can fall on:",
+  "choices": [
+   "Only the government",
+   "Current and past owners, even if they did not cause it",
+   "Only the party that dumped it",
+   "Only the listing broker"
+  ],
+  "answer": 1,
+  "why": "CERCLA imposes strict, joint and several liability that can reach current owners.",
+  "source": "General real estate principle; 42 U.S.C. § 9607",
+  "reviewed": false
+ },
+ {
+  "id": "N6-005",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Friable asbestos is most dangerous because:",
+  "choices": [
+   "It leaks into groundwater",
+   "It glows in the dark",
+   "It causes radon",
+   "It crumbles and releases fibers into the air"
+  ],
+  "answer": 3,
+  "why": "When asbestos is friable (crumbly), fibers become airborne and can be inhaled.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VI.B.b",
+  "reviewed": false
+ },
+ {
+  "id": "N6-006",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee notices water stains on a ceiling that the seller says came from an old, fixed leak. The best course is to:",
+  "choices": [
+   "Tell the buyer the roof is new",
+   "Disclose what is known and recommend inspection rather than vouch for the repair",
+   "Paint over the stains",
+   "Say nothing because Alabama is caveat emptor"
+  ],
+  "answer": 1,
+  "why": "Licensees must not misrepresent or conceal known defects; recommending inspection limits risk.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VI; see also Ala. Code § 34-27-36(b)(3)",
+  "reviewed": false
+ },
+ {
+  "id": "N7-001",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Under TRID, the Closing Disclosure must be received by the borrower at least how many business days before consummation?",
+  "choices": [
+   "7",
+   "10",
+   "3",
+   "1"
+  ],
+  "answer": 2,
+  "why": "The CFPB rule requires the Closing Disclosure at least 3 business days before consummation.",
+  "source": "General real estate principle; 12 CFR § 1026.19(f)",
+  "reviewed": false
+ },
+ {
+  "id": "N7-002",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A lender gives the Loan Estimate within how many business days of receiving a loan application?",
+  "choices": [
+   "5",
+   "7",
+   "3",
+   "10"
+  ],
+  "answer": 2,
+  "why": "The Loan Estimate must be delivered or mailed within 3 business days of application.",
+  "source": "General real estate principle; 12 CFR § 1026.19(e)",
+  "reviewed": false
+ },
+ {
+  "id": "N7-003",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A title company pays a listing agent $200 for each client the agent refers, with no services performed. This violates:",
+  "choices": [
+   "ECOA",
+   "RESPA Section 8 (kickbacks)",
+   "The statute of frauds",
+   "TILA"
+  ],
+  "answer": 1,
+  "why": "RESPA Section 8 bars fees or things of value for referrals of settlement service business.",
+  "source": "General real estate principle; 12 U.S.C. § 2607",
+  "reviewed": false
+ },
+ {
+  "id": "N7-004",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A clause that lets the lender demand full payment if the property is sold is a(n):",
+  "choices": [
+   "Defeasance clause",
+   "Acceleration clause only",
+   "Prepayment clause",
+   "Alienation (due-on-sale) clause"
+  ],
+  "answer": 3,
+  "why": "The alienation or due-on-sale clause lets the lender call the loan on transfer.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VII.A",
+  "reviewed": false
+ },
+ {
+  "id": "N7-005",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A loan with payments that pay only interest, leaving the full principal due at the end, is:",
+  "choices": [
+   "Fully amortized",
+   "A graduated payment loan",
+   "A term (straight) loan with a balloon of principal",
+   "A reverse mortgage"
+  ],
+  "answer": 2,
+  "why": "Interest-only payments leave the entire principal due at maturity.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VII.A",
+  "reviewed": false
+ },
+ {
+  "id": "N7-006",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Under the Equal Credit Opportunity Act, a lender may NOT deny credit because the applicant:",
+  "choices": [
+   "Receives public assistance income",
+   "Has a low credit score",
+   "Has high debt",
+   "Has insufficient income"
+  ],
+  "answer": 0,
+  "why": "ECOA prohibits discrimination based on receipt of public assistance, among other bases.",
+  "source": "General real estate principle; 15 U.S.C. § 1691",
+  "reviewed": false
+ },
+ {
+  "id": "N8-001",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A lot measures 220 ft by 396 ft. How many acres is it? (43,560 sq ft = 1 acre)",
+  "choices": [
+   "3.0",
+   "2.5",
+   "1.5",
+   "2.0"
+  ],
+  "answer": 3,
+  "why": "220 x 396 = 87,120 sq ft; 87,120 / 43,560 = 2.0 acres.",
+  "source": "Math; 43,560 sq ft/acre per Pearson VUE AL Candidate Handbook (#093300) math notes",
+  "reviewed": false
+ },
+ {
+  "id": "N8-002",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A house sells for $260,000 with a 6% total commission. The listing brokerage gets half, and the listing agent gets 70% of that. What does the listing agent earn?",
+  "choices": [
+   "$5,460",
+   "$7,800",
+   "$15,600",
+   "$10,920"
+  ],
+  "answer": 0,
+  "why": "$260,000 x 6% = $15,600; half = $7,800; 70% of $7,800 = $5,460.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-003",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An investment property produces $54,000 annual NOI. Similar properties sell at a 7.5% cap rate. What is the indicated value?",
+  "choices": [
+   "$405,000",
+   "$540,000",
+   "$720,000",
+   "$750,000"
+  ],
+  "answer": 2,
+  "why": "Value = NOI / rate = $54,000 / 0.075 = $720,000.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-004",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Annual taxes of $1,825 are paid in arrears for the calendar year. Closing is March 31 and the seller owns the day of closing. Using a 365-day year, what is the seller's debit?",
+  "choices": [
+   "$1,375",
+   "$1,370",
+   "$450",
+   "$455"
+  ],
+  "answer": 2,
+  "why": "Jan 1-Mar 31 = 90 days; $1,825 / 365 = $5.00 per day; 90 x $5.00 = $450 debit to seller (credit buyer).",
+  "source": "Math; proration method per Pearson VUE handbook math notes (question states 360/365 and who owns closing day)",
+  "reviewed": false
+ },
+ {
+  "id": "N8-005",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer gets an 80% loan on a $300,000 home and pays 2 discount points. How much are the points?",
+  "choices": [
+   "$6,000",
+   "$2,400",
+   "$4,800",
+   "$600"
+  ],
+  "answer": 2,
+  "why": "Loan = $240,000; 2 points = 2% of the loan = $4,800.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-006",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A seller wants to net $190,000 after paying a 5% commission and $3,500 in other closing costs. What is the minimum sale price (nearest dollar)?",
+  "choices": [
+   "$199,500",
+   "$200,000",
+   "$203,500",
+   "$203,684"
+  ],
+  "answer": 3,
+  "why": "($190,000 + $3,500) / (1 - 0.05) = $193,500 / 0.95 = $203,684 (rounded).",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-007",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A house bought for $180,000 sold for $207,000. What was the percentage of profit?",
+  "choices": [
+   "13%",
+   "27%",
+   "87%",
+   "15%"
+  ],
+  "answer": 3,
+  "why": "Profit $27,000 / cost $180,000 = 0.15 = 15%.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-008",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A rectangular room is 15 ft by 18 ft. Carpet costs $3.60 per square yard. What is the cost?",
+  "choices": [
+   "$324",
+   "$108",
+   "$270",
+   "$972"
+  ],
+  "answer": 1,
+  "why": "15 x 18 = 270 sq ft; 270 / 9 = 30 sq yd; 30 x $3.60 = $108.",
+  "source": "Math; 9 sq ft per sq yd",
+  "reviewed": false
+ },
+ {
+  "id": "S2-001",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "To apply for an Alabama broker license (not reciprocal), how long must the applicant have held an active salesperson license?",
+  "choices": [
+   "24 of the 36 months immediately before applying",
+   "5 years",
+   "12 of the last 24 months",
+   "36 of the last 48 months"
+  ],
+  "answer": 0,
+  "why": "Broker applicants need an active salesperson license for at least 24 of the 36 months before applying.",
+  "source": "Ala. Code § 34-27-32(d)(1); Pearson VUE AL Candidate Handbook #093300",
+  "reviewed": false
+ },
+ {
+  "id": "S2-002",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The minimum age to hold an Alabama real estate license is:",
+  "choices": [
+   "21",
+   "18",
+   "19",
+   "No minimum"
+  ],
+  "answer": 2,
+  "why": "Licensees must be at least 19 years old.",
+  "source": "Ala. Code § 34-27-32(a)(4)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-003",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A salesperson finishes the 60-hour broker prelicense course on March 1 but has not passed the exam by September 15. Under the candidate handbook she must:",
+  "choices": [
+   "Retake the prelicense course and be authorized again",
+   "Simply rebook the exam",
+   "Take only the state portion",
+   "Apply for a waiver from Pearson"
+  ],
+  "answer": 0,
+  "why": "Authorization lasts six months from course completion; after that the course must be retaken.",
+  "source": "Pearson VUE AL Candidate Handbook #093300 (Broker applicants; Retaking the exam)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-004",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An active licensee renewing for a new license period must complete how many hours of approved continuing education, and by when?",
+  "choices": [
+   "15 hours by September 30 of the final year of the license period",
+   "30 hours by October 1",
+   "15 hours by December 31",
+   "10 hours by August 31"
+  ],
+  "answer": 0,
+  "why": "15 clock hours of approved CE by September 30 of the final year; otherwise the license goes inactive October 1.",
+  "source": "Ala. Code § 34-27-35(j)(1)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-005",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee files the renewal form and fees on September 20 of the final year of the license period. What happens?",
+  "choices": [
+   "The license lapses",
+   "The license renews, but a late penalty is added to the renewal fees",
+   "No penalty, since September 30 is the deadline",
+   "The license goes inactive automatically"
+  ],
+  "answer": 1,
+  "why": "Filing September 1 through 30 renews the license with a penalty added; the on-time deadline is August 31. Missing September 30 makes it inactive October 1.",
+  "source": "Ala. Code § 34-27-35(g)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-006",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An Alabama license expired at midnight September 30. The licensee does nothing for 13 months. The license is now:",
+  "choices": [
+   "Automatically reinstated",
+   "Revoked",
+   "Inactive and renewable",
+   "Lapsed, subject to requirements for those never licensed (barring a hardship ruling)"
+  ],
+  "answer": 3,
+  "why": "An expired license may be renewed within 12 months; after that it is lapsed.",
+  "source": "Ala. Code § 34-27-35(i)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-007",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A licensee changes home or business address. Written notice to the Commission is due within:",
+  "choices": [
+   "At next renewal",
+   "10 days",
+   "60 days",
+   "30 days"
+  ],
+  "answer": 3,
+  "why": "Licensees must notify the Commission in writing of an address change within 30 days.",
+  "source": "Ala. Code § 34-27-35(h)",
+  "reviewed": false
+ },
+ {
+  "id": "S3-001",
+  "section": "state",
+  "topic": "S3",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A licensee asks to put her license on inactive status. Which statement is true?",
+  "choices": [
+   "No act requiring a license may be performed under an inactive license",
+   "She may still list property if her broker approves",
+   "Inactive licenses never need renewal",
+   "The broker keeps the license on display"
+  ],
+  "answer": 0,
+  "why": "Inactive licenses are held at the Commission and no licensed activity is allowed.",
+  "source": "Ala. Code § 34-27-32(k); § 34-27-35(i)",
+  "reviewed": false
+ },
+ {
+  "id": "S3-002",
+  "section": "state",
+  "topic": "S3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A licensee activates an inactive license for the first time in a license period. How many approved CE hours are required to activate?",
+  "choices": [
+   "15",
+   "6",
+   "30",
+   "None"
+  ],
+  "answer": 0,
+  "why": "Activation for the first time in a license period requires 15 clock hours of approved CE.",
+  "source": "Ala. Admin. Code r. 790-X-2-.13",
+  "reviewed": false
+ },
+ {
+  "id": "S3-003",
+  "section": "state",
+  "topic": "S3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Which license change carries NO fee under the license law?",
+  "choices": [
+   "Change of business location",
+   "Change of qualifying broker",
+   "Changing from active to inactive status",
+   "Changing from inactive to active status"
+  ],
+  "answer": 2,
+  "why": "Changes cost $25 each, but going from active to inactive has no fee.",
+  "source": "Ala. Code § 34-27-34(b)(6)",
+  "reviewed": false
+ },
+ {
+  "id": "S3-004",
+  "section": "state",
+  "topic": "S3",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A salesperson leaves Broker A on Monday and Broker B files the transfer the same day. She has a showing Tuesday; the new license has not been issued. She should:",
+  "choices": [
+   "Not perform licensed acts until the new active license is issued",
+   "Show it as an unlicensed assistant",
+   "Show it under Broker A",
+   "Show the property under Broker B"
+  ],
+  "answer": 0,
+  "why": "After changing qualifying brokers, no licensed act may be performed until a new active license is issued.",
+  "source": "Ala. Code § 34-27-34(e)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-001",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "How many locations may one person serve as qualifying broker for?",
+  "choices": [
+   "One",
+   "Up to three",
+   "Unlimited",
+   "Two, if in the same county"
+  ],
+  "answer": 0,
+  "why": "No person may serve as qualifying broker at more than one location.",
+  "source": "Ala. Code § 34-27-32(h)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-002",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A broker wants to be qualifying broker for two companies. Which is required?",
+  "choices": [
+   "Nothing extra",
+   "A $5,000 bond",
+   "A second broker exam",
+   "Written consent of all the companies, a copy filed with the Commission, and both companies sharing the same address"
+  ],
+  "answer": 3,
+  "why": "Serving more than one company requires written consent, filed with AREC, and the same company address.",
+  "source": "Ala. Code § 34-27-32(i)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-003",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A company's qualifying broker dies. Within what time may the company designate someone to apply as temporary qualifying broker?",
+  "choices": [
+   "10 days",
+   "6 months",
+   "30 days",
+   "60 days"
+  ],
+  "answer": 2,
+  "why": "The company license becomes invalid, and within 30 days the company may designate a temporary qualifying broker.",
+  "source": "Ala. Code § 34-27-32(l)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-004",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A temporary qualifying broker license is granted after the qualifying broker's death. How long may the company operate under it?",
+  "choices": [
+   "90 days",
+   "30 days",
+   "One year",
+   "No more than six months after issuance"
+  ],
+  "answer": 3,
+  "why": "The company may operate under the temporary qualifying broker for no more than six months.",
+  "source": "Ala. Code § 34-27-32(l)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-005",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A company opens a second office across town. It needs:",
+  "choices": [
+   "Nothing; one license covers all offices",
+   "Only a new sign",
+   "Approval from the local board of Realtors",
+   "A branch office license with a qualifying broker licensed at that address"
+  ],
+  "answer": 3,
+  "why": "Each separate location needs a company or branch license, supervised by a qualifying broker licensed there.",
+  "source": "Ala. Code § 34-27-32(h)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-006",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Who is responsible for supervising licensees at a branch office?",
+  "choices": [
+   "The branch and company qualifying brokers share equal responsibility",
+   "Only the company qualifying broker",
+   "Only the branch qualifying broker",
+   "The Commission"
+  ],
+  "answer": 0,
+  "why": "Branch and company qualifying brokers share equal responsibility for licensees assigned to the branch.",
+  "source": "Ala. Code § 34-27-32(h)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-007",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A qualifying broker never gives new agents any orientation and does not review the contract forms they use. Under AREC rules this is:",
+  "choices": [
+   "Failure to properly supervise",
+   "Acceptable if agents are experienced",
+   "Only a matter for the local board",
+   "A recovery fund issue"
+  ],
+  "answer": 0,
+  "why": "Failing to orient new licensees and to ensure forms are reviewed are listed supervision failures.",
+  "source": "Ala. Admin. Code r. 790-X-3-.15(9), (13)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-008",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Where must an active salesperson's license certificate be kept?",
+  "choices": [
+   "With the qualifying broker, publicly displayed at the address on the certificate",
+   "In the MLS file",
+   "At the Commission",
+   "With the salesperson"
+  ],
+  "answer": 0,
+  "why": "Certificates are kept by the qualifying broker and publicly displayed at the licensed address.",
+  "source": "Ala. Code § 34-27-35(a)",
+  "reviewed": false
+ },
+ {
+  "id": "S5-001",
+  "section": "state",
+  "topic": "S5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The maximum the Recovery Fund will pay on claims arising out of the SAME transaction, regardless of the number of claimants, is:",
+  "choices": [
+   "$25,000",
+   "$100,000",
+   "$50,000",
+   "$10,000"
+  ],
+  "answer": 0,
+  "why": "Claims from the same transaction are capped at $25,000 in the aggregate.",
+  "source": "Ala. Code § 34-27-31(b)(3)",
+  "reviewed": false
+ },
+ {
+  "id": "S5-002",
+  "section": "state",
+  "topic": "S5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Total Recovery Fund payments on judgments against any one licensee may not exceed:",
+  "choices": [
+   "No limit",
+   "$25,000",
+   "$50,000",
+   "$100,000"
+  ],
+  "answer": 2,
+  "why": "Payments for claims against any one person are capped at $50,000 in the aggregate.",
+  "source": "Ala. Code § 34-27-31(b)(2)",
+  "reviewed": false
+ },
+ {
+  "id": "S5-003",
+  "section": "state",
+  "topic": "S5",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee sells his own house and misrepresents its condition. The buyer wins a judgment. Can the buyer recover from the Recovery Fund?",
+  "choices": [
+   "Yes, up to $50,000",
+   "Only if the licensee is inactive",
+   "No; the fund does not cover a licensee acting on his own behalf regarding his own property",
+   "Yes, up to $25,000"
+  ],
+  "answer": 2,
+  "why": "The fund is not obligated for acts of a licensee acting on his own behalf (or for a spouse, child or parent) on property in which they have an interest.",
+  "source": "Ala. Code § 34-27-31(b)(1)",
+  "reviewed": false
+ },
+ {
+  "id": "S5-004",
+  "section": "state",
+  "topic": "S5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "If the Commission pays a claim from the Recovery Fund for a licensee, the licensee:",
+  "choices": [
+   "Can discharge the debt in bankruptcy and keep the license",
+   "May have all licenses terminated and must repay the amount plus 12% interest before getting a new license",
+   "Pays only court costs",
+   "Owes nothing"
+  ],
+  "answer": 1,
+  "why": "Licenses may be terminated; a new license may be refused until repaid in full plus 12% interest; bankruptcy does not relieve this.",
+  "source": "Ala. Code § 34-27-31(e)(6)",
+  "reviewed": false
+ },
+ {
+  "id": "S6-001",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "For each violation of the license law, the Commission may impose a fine of:",
+  "choices": [
+   "$50 to $1,000",
+   "$500 to $10,000",
+   "$100 to $2,500",
+   "$100 to $5,000"
+  ],
+  "answer": 3,
+  "why": "Fines range from $100 to $5,000 (raised from $2,500 by Act 2025-380).",
+  "source": "Ala. Code § 34-27-36(a)(2)a; AREC summary of Act 2025-380",
+  "reviewed": false
+ },
+ {
+  "id": "S6-002",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A licensee wants to appeal a final Commission order. She must file a notice of appeal within:",
+  "choices": [
+   "10 days",
+   "60 days",
+   "90 days",
+   "30 days after the date of the final order"
+  ],
+  "answer": 3,
+  "why": "Findings are final unless notice of appeal is filed within 30 days of the final order, with a $200 appeal bond.",
+  "source": "Ala. Code § 34-27-38(a)",
+  "reviewed": false
+ },
+ {
+  "id": "S6-003",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "During an appeal of a Commission decision to suspend a license, the suspension:",
+  "choices": [
+   "Is automatically stayed",
+   "Stays in effect unless the court grants a stay; the appeal is not a supersedeas",
+   "Becomes a fine",
+   "Ends"
+  ],
+  "answer": 1,
+  "why": "An appeal does not act as supersedeas, though the court may stay the decision.",
+  "source": "Ala. Code § 34-27-38(b)",
+  "reviewed": false
+ },
+ {
+  "id": "S6-004",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An application for rehearing must be filed within how many days of receiving notice of the decision?",
+  "choices": [
+   "45",
+   "30",
+   "15",
+   "60"
+  ],
+  "answer": 1,
+  "why": "Rehearing applications are due within 30 days; if the Commission does not act within 30 days of filing, it is deemed denied.",
+  "source": "Ala. Code § 34-27-37(d)",
+  "reviewed": false
+ },
+ {
+  "id": "S6-005",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Besides fines, which is a penalty the Commission may impose on a licensee?",
+  "choices": [
+   "Seizing the licensee's home",
+   "Barring MLS membership",
+   "Requiring an approved education course, a public reprimand, or suspension or revocation",
+   "Jail time"
+  ],
+  "answer": 2,
+  "why": "Penalties include fines, extra education, public reprimand, and suspension or revocation.",
+  "source": "Ala. Code § 34-27-36(a)(2)",
+  "reviewed": false
+ },
+ {
+  "id": "S7-001",
+  "section": "state",
+  "topic": "S7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The AREC estimated closing statement rule applies to which kind of transaction?",
+  "choices": [
+   "A single-family residential sales transaction",
+   "Only new construction",
+   "Only cash sales",
+   "Any commercial lease"
+  ],
+  "answer": 0,
+  "why": "Rule 790-X-3-.04 is written for single-family residential sales transactions.",
+  "source": "Ala. Admin. Code r. 790-X-3-.04",
+  "reviewed": false
+ },
+ {
+  "id": "S7-002",
+  "section": "state",
+  "topic": "S7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "What must the statement contain?",
+  "choices": [
+   "Only the commission amount",
+   "The licensee's best estimates of all costs the consumer may have at closing and their approximate amounts",
+   "The appraised value",
+   "The lender's rate sheet"
+  ],
+  "answer": 1,
+  "why": "It must show best estimates of the consumer's closing costs and approximate amounts.",
+  "source": "Ala. Admin. Code r. 790-X-3-.04",
+  "reviewed": false
+ },
+ {
+  "id": "S7-003",
+  "section": "state",
+  "topic": "S7",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Who keeps the licensee's copy of the signed estimated closing statements, and must a cooperating broker keep both the buyer's and the seller's?",
+  "choices": [
+   "The lender; yes both",
+   "The statements go in the licensee's qualifying broker's file; a cooperating broker need not keep both sides",
+   "The Commission; no",
+   "The licensee alone; yes both"
+  ],
+  "answer": 1,
+  "why": "Retaining each licensee's own statements in the qualifying broker's file is sufficient; cooperating brokers need not keep both sides.",
+  "source": "Ala. Admin. Code r. 790-X-3-.04",
+  "reviewed": false
+ },
+ {
+  "id": "S7-004",
+  "section": "state",
+  "topic": "S7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "How does the consumer acknowledge receipt of the estimated closing statement?",
+  "choices": [
+   "By signing the form",
+   "Verbally",
+   "By email only",
+   "No acknowledgment is required"
+  ],
+  "answer": 0,
+  "why": "The rule requires the consumer to acknowledge receipt by signature on the form.",
+  "source": "Ala. Admin. Code r. 790-X-3-.04",
+  "reviewed": false
+ },
+ {
+  "id": "S8-001",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Trust funds must be held in a separate federally insured account in a financial institution located:",
+  "choices": [
+   "At the Commission",
+   "In the county of the property",
+   "In Alabama",
+   "Anywhere in the U.S."
+  ],
+  "answer": 2,
+  "why": "Funds belonging to others must be in a separate federally insured account at a financial institution located in Alabama.",
+  "source": "Ala. Code § 34-27-36(b)(8)b; Ala. Admin. Code r. 790-X-3-.03(1)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-002",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer hands an agent $2,000 cash as earnest money with an offer. When must it be deposited?",
+  "choices": [
+   "Immediately",
+   "At closing",
+   "When the offer is accepted",
+   "Within 3 business days"
+  ],
+  "answer": 0,
+  "why": "Cash (U.S. currency) must be deposited immediately.",
+  "source": "Ala. Admin. Code r. 790-X-3-.03(3)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-003",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An earnest money check comes with an offer; the contract form is silent on when to deposit. When must it be deposited?",
+  "choices": [
+   "Immediately on receipt",
+   "When the offer becomes a contract",
+   "At closing",
+   "Within 10 days"
+  ],
+  "answer": 1,
+  "why": "If the contract does not specify, a check is deposited when the offer becomes a contract.",
+  "source": "Ala. Admin. Code r. 790-X-3-.03(3)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-004",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A sale falls through and buyer and seller both demand the earnest money. The qualifying broker may disburse it only:",
+  "choices": [
+   "After 30 days to whoever asks first",
+   "To the buyer, because the deal failed",
+   "Under a written agreement signed by all parties, a court order, or by depositing it with the court (interpleader)",
+   "To the seller, as liquidated damages"
+  ],
+  "answer": 2,
+  "why": "Disputed trust funds move only by written agreement of all parties or court order; interpleader is allowed.",
+  "source": "Ala. Admin. Code r. 790-X-3-.03(5), (7)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-005",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "After a sale closes, trust funds must be disbursed to the proper parties within:",
+  "choices": [
+   "7 business days of consummation",
+   "30 days",
+   "3 business days",
+   "At the broker's discretion"
+  ],
+  "answer": 0,
+  "why": "Trust funds must be disbursed within 7 business days of consummation, unless the rule says otherwise.",
+  "source": "Ala. Admin. Code r. 790-X-3-.03(5)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-006",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Records of funds belonging to others must be kept for at least:",
+  "choices": [
+   "1 year",
+   "5 years",
+   "7 years",
+   "3 years"
+  ],
+  "answer": 3,
+  "why": "Licensees must keep complete records of funds of others for at least three years.",
+  "source": "Ala. Code § 34-27-36(b)(8)c",
+  "reviewed": false
+ },
+ {
+  "id": "S9-001",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Under Alabama law, before a written agency agreement is signed, a licensee working with a consumer is considered a:",
+  "choices": [
+   "Seller's subagent",
+   "Transaction facilitator",
+   "Dual agent",
+   "Buyer's agent"
+  ],
+  "answer": 1,
+  "why": "From initial contact until a written agency agreement exists, the licensee is a transaction facilitator.",
+  "source": "Ala. Code § 34-27-82(b)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-002",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "When must the RECAD (Real Estate Brokerage Services Disclosure) be provided to a prospective buyer?",
+  "choices": [
+   "At closing",
+   "Only when an offer is written",
+   "As soon as reasonably possible, before confidential information is disclosed and at least before providing any brokerage service such as showing a property",
+   "Only if the buyer asks"
+  ],
+  "answer": 2,
+  "why": "The disclosure is due as soon as reasonably possible and before any brokerage service, including showing a property.",
+  "source": "Ala. Code § 34-27-82(c); Ala. Admin. Code r. 790-X-3-.13(2)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-003",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer refuses to sign the RECAD form. The licensee should:",
+  "choices": [
+   "Note on the form that the consumer declined to sign",
+   "Report the buyer to AREC",
+   "Sign it for the buyer",
+   "Stop working with the buyer"
+  ],
+  "answer": 0,
+  "why": "Consumers are not required to sign; the licensee notes the refusal on the form.",
+  "source": "Ala. Admin. Code r. 790-X-3-.13(2)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-004",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Which situation does NOT require the RECAD disclosure?",
+  "choices": [
+   "Selling land to a limited liability company",
+   "Showing a home to an individual buyer",
+   "Writing an offer for a married couple",
+   "Listing an individual's home"
+  ],
+  "answer": 0,
+  "why": "Transactions with corporations, LLCs, partnerships, trusts and governmental entities are excepted.",
+  "source": "Ala. Code § 34-27-82(d)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-005",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "After October 1, 2025, two agents at the same company represent the buyer and the seller in the same sale. If the qualifying broker designates them in writing, they are:",
+  "choices": [
+   "Designated single agents, each representing only his or her own client",
+   "Subagents",
+   "Transaction facilitators",
+   "Limited consensual dual agents"
+  ],
+  "answer": 0,
+  "why": "Act 2025-380 created designated single agency; a designated single agent is not a dual agent.",
+  "source": "Ala. Code § 34-27-82(g) (Act 2025-380); AREC Designated Single Agency whitepaper (Sept 2025)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-006",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Under current Alabama law, dual agency exists only when:",
+  "choices": [
+   "A broker co-brokes with another firm",
+   "The buyer has no agent",
+   "One licensee, with informed written consent of all parties, represents both buyer and seller",
+   "Two agents in one company represent opposite sides"
+  ],
+  "answer": 2,
+  "why": "Dual agency is now limited to one licensee representing both parties with informed written consent.",
+  "source": "Ala. Code § 34-27-81(8); § 34-27-85(c); Act 2025-380",
+  "reviewed": false
+ },
+ {
+  "id": "S9-007",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A written brokerage agreement is required before a licensee:",
+  "choices": [
+   "Shows a property to a consumer",
+   "Lists a property for sale or submits an offer on a consumer's behalf for compensation",
+   "Answers questions at an open house",
+   "Hands out a RECAD form"
+  ],
+  "answer": 1,
+  "why": "A consumer need not sign an agreement to see property, but one is required before listing or submitting an offer.",
+  "source": "Ala. Code § 34-27-82(e)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-008",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "How often must the qualifying broker explain the company's agency disclosure office policy to licensees, and how long is the signed acknowledgment kept?",
+  "choices": [
+   "Every renewal; 5 years",
+   "Never; it is optional",
+   "Once at hiring; 1 year",
+   "At least once a year; 3 years"
+  ],
+  "answer": 3,
+  "why": "The policy is explained at least yearly; each licensee's signed acknowledgment is retained for three years.",
+  "source": "Ala. Code § 34-27-83",
+  "reviewed": false
+ },
+ {
+  "id": "S10-001",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A listing agent's yard sign is on a property without the owner's consent. This is:",
+  "choices": [
+   "Allowed for 48 hours",
+   "Allowed if the property is in the MLS",
+   "Only an HOA matter",
+   "A violation of license law"
+  ],
+  "answer": 3,
+  "why": "Placing a sign on property without the owner's consent is a prohibited act.",
+  "source": "Ala. Code § 34-27-36(b)(9)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-002",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A broker accepts a listing in which the seller gets $250,000 and the broker keeps anything above that. In Alabama this is:",
+  "choices": [
+   "An exclusive agency listing",
+   "Allowed if in writing",
+   "A prohibited net listing",
+   "Allowed for land only"
+  ],
+  "answer": 2,
+  "why": "Brokers may not accept net listings.",
+  "source": "Ala. Code § 34-27-36(b)(19)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-003",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A salesperson receives a $1,000 bonus directly from a builder for selling a spec home. Why is this a violation?",
+  "choices": [
+   "A salesperson may accept compensation only from his or her qualifying broker",
+   "It is not reported to the MLS",
+   "It exceeds 3%",
+   "Builders may never pay bonuses"
+  ],
+  "answer": 0,
+  "why": "Salespersons and associate brokers may accept compensation only from their qualifying broker.",
+  "source": "Ala. Code § 34-27-36(b)(14)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-004",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An agent's ad shows her name in large type and the company name in much smaller type at the bottom. Under the 'prominently' standard, the company name must be:",
+  "choices": [
+   "Anywhere in the ad",
+   "In a font size equal to or larger than any other name, text or logo (other than terms like 'for sale' or 'for lease')",
+   "At least 8-point",
+   "Only in the ad's web link"
+  ],
+  "answer": 1,
+  "why": "\"Prominently\" means a font equal to or larger than any other name, text or logo, other than 'for sale' or 'for lease'.",
+  "source": "Ala. Code § 34-27-36(b)(15)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-005",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A written listing agreement says it lasts 'until the property sells.' This violates the law because:",
+  "choices": [
+   "Only the seller can sign it",
+   "Listings must be recorded",
+   "Listings must be 90 days",
+   "A listing must include a fixed expiration date"
+  ],
+  "answer": 3,
+  "why": "Failing to include a fixed date of expiration in a written listing is a violation.",
+  "source": "Ala. Code § 34-27-36(b)(24)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-006",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An agent persuades a buyer to break a signed contract on House A so the agent can sell him a house with a bigger commission. This is:",
+  "choices": [
+   "Inducing a party to break a contract for the licensee's personal gain",
+   "A net listing",
+   "Puffing",
+   "Legal if the buyer agrees"
+  ],
+  "answer": 0,
+  "why": "Inducing a breach to substitute a new contract for personal gain is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(13)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-007",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A broker pays a portion of a commission to an unlicensed friend for finding a buyer. This is:",
+  "choices": [
+   "A violation; compensation may be shared only with licensees or an MLS",
+   "Allowed for out-of-state friends",
+   "Allowed under $500",
+   "Allowed if disclosed"
+  ],
+  "answer": 0,
+  "why": "Paying or dividing compensation with anyone other than a licensee or MLS is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(11)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-008",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee plans to buy, through her LLC, a property her company has listed. She must:",
+  "choices": [
+   "Disclose her intention to acquire an interest to the owner (and give timely written disclosure of her personal interest to all parties)",
+   "Get AREC approval",
+   "Do nothing special",
+   "Resign her license first"
+  ],
+  "answer": 0,
+  "why": "Licensees must disclose intent to acquire an interest and give prior written disclosure of personal interest.",
+  "source": "Ala. Code § 34-27-36(b)(17); Ala. Code § 34-27-84(a)(6)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-009",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A developer offers a raffle for a free lot to people who tour a subdivision with a licensee. Under license law this is:",
+  "choices": [
+   "Prohibited: offering free lots or conducting lotteries to influence a purchase",
+   "Allowed if no purchase is required",
+   "Allowed with a permit",
+   "Only a federal issue"
+  ],
+  "answer": 0,
+  "why": "Offering free lots or lotteries to influence purchases is a listed violation.",
+  "source": "Ala. Code § 34-27-36(b)(23)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-010",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A qualifying broker must keep copies of contracts, leases, listings and other transaction records for:",
+  "choices": [
+   "Permanently",
+   "1 year",
+   "3 years",
+   "5 years"
+  ],
+  "answer": 2,
+  "why": "Qualifying brokers or companies must keep transaction records for three years.",
+  "source": "Ala. Code § 34-27-36(b)(30)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-011",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee acting for both buyer and seller never got written consent from either party. Which violation is clearest?",
+  "choices": [
+   "Acting for more than one party without the knowledge and written consent of all parties",
+   "Net listing",
+   "Commingling",
+   "Blind ad"
+  ],
+  "answer": 0,
+  "why": "Acting for more than one party without everyone's knowledge and written consent is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(7); Ala. Code § 34-27-85(c)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-012",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "At the time an offer is presented, a licensee must inform the buyer or seller that:",
+  "choices": [
+   "The appraised value",
+   "They will be expected to pay certain closing costs and the approximate amount",
+   "The agent's commission split",
+   "The other side's bottom line"
+  ],
+  "answer": 1,
+  "why": "Failing to inform of expected closing costs and their approximate amount when an offer is presented is a violation.",
+  "source": "Ala. Code § 34-27-36(b)(21)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-013",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee knows the house has a hidden foundation crack that a reasonable buyer would weigh heavily, but the seller asks the agent to stay quiet. The licensee:",
+  "choices": [
+   "Must withdraw only",
+   "May stay quiet because Alabama is caveat emptor",
+   "May disclose only if asked",
+   "Must disclose the known latent defect to the potential buyer"
+  ],
+  "answer": 3,
+  "why": "Licensees may not fail to disclose a known latent structural defect that would be significant to a reasonable buyer, despite caveat emptor for sellers.",
+  "source": "Ala. Code § 34-27-36(b)(3)",
+  "reviewed": false
+ },
+ {
+  "id": "N1-009",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "The owner of Lot A has a recorded right to cross Lot B to reach the public road. Lot B is the:",
+  "choices": [
+   "Tenement in gross",
+   "Dominant tenement",
+   "Servient tenement",
+   "Appurtenant estate"
+  ],
+  "answer": 2,
+  "why": "The parcel burdened by an easement is the servient tenement; the parcel that benefits is the dominant tenement.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.2.b",
+  "reviewed": false
+ },
+ {
+  "id": "N1-010",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A developer splits one tract and sells the back parcel, which now has no access except across the retained front parcel. No easement was written. The back owner will most likely claim an:",
+  "choices": [
+   "License",
+   "Easement by necessity",
+   "Easement in gross",
+   "Encroachment"
+  ],
+  "answer": 1,
+  "why": "When a division of land leaves a parcel landlocked, courts generally imply an easement by necessity across the retained land.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.2.b",
+  "reviewed": false
+ },
+ {
+  "id": "N1-011",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A metes-and-bounds description must begin at a:",
+  "choices": [
+   "Base line",
+   "Point of beginning, and it closes by returning to that point",
+   "Benchmark",
+   "Section corner only"
+  ],
+  "answer": 1,
+  "why": "The description starts at a point of beginning (POB), follows bearings and distances, and returns to the POB.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.C.1",
+  "reviewed": false
+ },
+ {
+  "id": "N1-012",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which method of legal description refers to a recorded subdivision plat map?",
+  "choices": [
+   "Lot, block and subdivision",
+   "Metes and bounds",
+   "Street address",
+   "Rectangular survey"
+  ],
+  "answer": 0,
+  "why": "Lot, block and subdivision descriptions point to a plat recorded in the public records.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.C.1",
+  "reviewed": false
+ },
+ {
+  "id": "N1-013",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A standard township in the rectangular survey system contains how many acres?",
+  "choices": [
+   "23,040",
+   "640",
+   "5,760",
+   "36,000"
+  ],
+  "answer": 0,
+  "why": "A township is 36 sections of 640 acres each: 36 x 640 = 23,040 acres.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.C.1; 640 acres per section",
+  "reviewed": false
+ },
+ {
+  "id": "N1-014",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "When an owner dies with no will and no heirs, title passes to the state under the power of:",
+  "choices": [
+   "Escheat",
+   "Taxation",
+   "Eminent domain",
+   "Police power"
+  ],
+  "answer": 0,
+  "why": "Escheat returns the property to the state when there is no legal owner or heir.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.1.a",
+  "reviewed": false
+ },
+ {
+  "id": "N1-015",
+  "section": "national",
+  "topic": "N1",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A subdivision's recorded covenants require a 2,000-square-foot minimum house, while city zoning allows 1,200. A buyer plans a 1,500-square-foot house. Which controls?",
+  "choices": [
+   "Neither, since they conflict",
+   "The more restrictive covenant, which is enforceable by the other owners",
+   "Zoning, because it is public law",
+   "Whichever was adopted first"
+  ],
+  "answer": 1,
+  "why": "Private deed restrictions can be stricter than zoning; where they conflict, the more restrictive rule controls.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) I.D.2.a",
+  "reviewed": false
+ },
+ {
+  "id": "N2-008",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Co-ownership available only to a married couple, with survivorship, in states that recognize it, is:",
+  "choices": [
+   "Tenancy in common",
+   "Joint tenancy with unequal shares",
+   "Community property",
+   "Tenancy by the entirety"
+  ],
+  "answer": 3,
+  "why": "Tenancy by the entirety is held by spouses as a single unit with the right of survivorship.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.1",
+  "reviewed": false
+ },
+ {
+  "id": "N2-009",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Which lien generally takes priority over earlier-recorded mortgages?",
+  "choices": [
+   "A vendor's lien",
+   "A mechanic's lien",
+   "A judgment lien",
+   "A lien for unpaid real property taxes"
+  ],
+  "answer": 3,
+  "why": "Real property tax liens are superior to other liens regardless of recording date.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.4",
+  "reviewed": false
+ },
+ {
+  "id": "N2-010",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A neighbor has used a strip of Ana's land for 30 years with Ana's permission. The neighbor claims title by adverse possession. Result?",
+  "choices": [
+   "Succeeds if taxes were paid",
+   "Succeeds, because 30 years is long enough",
+   "Fails only if Ana was out of state",
+   "Fails, because permissive use is not hostile"
+  ],
+  "answer": 3,
+  "why": "Adverse possession requires actual, open, hostile, exclusive and continuous use; permission defeats hostility.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.B.3.b",
+  "reviewed": false
+ },
+ {
+  "id": "N2-011",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A grantor signs a deed and puts it in a drawer. He dies before giving it to the grantee. Was title transferred?",
+  "choices": [
+   "Yes, if recorded later by the heirs",
+   "No; a deed is not effective without delivery and acceptance",
+   "Yes, if notarized",
+   "Yes, once signed"
+  ],
+  "answer": 1,
+  "why": "A valid deed must be delivered to and accepted by the grantee during the grantor's life.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.B.1",
+  "reviewed": false
+ },
+ {
+  "id": "N2-012",
+  "section": "national",
+  "topic": "N2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A tenant pays base rent and also pays property taxes, insurance and maintenance. This lease is a:",
+  "choices": [
+   "Gross lease",
+   "Percentage lease",
+   "Graduated lease",
+   "Net lease"
+  ],
+  "answer": 3,
+  "why": "In a net lease the tenant pays operating expenses in addition to rent.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) II.A.3.c",
+  "reviewed": false
+ },
+ {
+  "id": "N3-009",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A rental has monthly rent of $1,800 and sells at a gross rent multiplier of 110. What is its indicated value?",
+  "choices": [
+   "$198,000",
+   "$216,000",
+   "$16,364",
+   "$180,000"
+  ],
+  "answer": 0,
+  "why": "Value = GRM x monthly rent = 110 x $1,800 = $198,000.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.3",
+  "reviewed": false
+ },
+ {
+  "id": "N3-010",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A building costing $240,000 has a 40-year economic life. Using straight-line depreciation, what is the annual depreciation?",
+  "choices": [
+   "$6,000",
+   "$4,000",
+   "$10,000",
+   "$8,000"
+  ],
+  "answer": 0,
+  "why": "$240,000 / 40 years = $6,000 per year.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.2.a",
+  "reviewed": false
+ },
+ {
+  "id": "N3-011",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Using the cost approach: replacement cost new is $300,000, accumulated depreciation is $60,000, and the land is worth $80,000. What is the indicated value?",
+  "choices": [
+   "$300,000",
+   "$380,000",
+   "$240,000",
+   "$320,000"
+  ],
+  "answer": 3,
+  "why": "$300,000 - $60,000 = $240,000 for the improvement; add the $80,000 land = $320,000.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.C.2",
+  "reviewed": false
+ },
+ {
+  "id": "N3-012",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A modest house sits in a neighborhood of much more expensive homes, and its value is lifted by its surroundings. This is the principle of:",
+  "choices": [
+   "Regression",
+   "Anticipation",
+   "Progression",
+   "Conformity"
+  ],
+  "answer": 2,
+  "why": "Progression: the worth of a lesser property is increased by proximity to better ones. Regression is the reverse.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.A.3",
+  "reviewed": false
+ },
+ {
+  "id": "N3-013",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which is NOT one of the four tests of highest and best use?",
+  "choices": [
+   "Most popular with neighbors",
+   "Physically possible",
+   "Financially feasible",
+   "Legally permissible"
+  ],
+  "answer": 0,
+  "why": "The tests are legally permissible, physically possible, financially feasible and maximally productive.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.A.3",
+  "reviewed": false
+ },
+ {
+  "id": "N3-014",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which federal law created the framework for state-certified and licensed appraisers in federally related transactions?",
+  "choices": [
+   "ECOA",
+   "RESPA",
+   "FIRREA (Title XI)",
+   "TILA"
+  ],
+  "answer": 2,
+  "why": "Title XI of FIRREA requires appraisals for federally related transactions to be by state-licensed or certified appraisers.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.B.2; 12 U.S.C. § 3331 et seq.",
+  "reviewed": false
+ },
+ {
+  "id": "N3-015",
+  "section": "national",
+  "topic": "N3",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "The sales comparison, cost and income approaches produce three different values. The appraiser's final step is to:",
+  "choices": [
+   "Average the three",
+   "Choose the highest",
+   "Reconcile them, weighting the most reliable approach for the property type",
+   "Ask the client"
+  ],
+  "answer": 2,
+  "why": "Reconciliation weighs the reliability of each indication to reach a final value conclusion; it is not a simple average.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) III.B.1",
+  "reviewed": false
+ },
+ {
+  "id": "N4-012",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A contract in which one or both parties still have obligations to perform is:",
+  "choices": [
+   "Executory",
+   "Executed",
+   "Void",
+   "Implied"
+  ],
+  "answer": 0,
+  "why": "Executory contracts have unperformed duties; executed means fully performed.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.A",
+  "reviewed": false
+ },
+ {
+  "id": "N4-013",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer pays the owner $500 for the exclusive right to buy a property at a set price within 60 days. If the buyer decides not to buy:",
+  "choices": [
+   "The buyer is liable for damages",
+   "The buyer owes nothing more; only the owner is bound",
+   "The owner must refund the $500",
+   "A broker commission is due"
+  ],
+  "answer": 1,
+  "why": "An option is a unilateral contract: the optionor must sell if the optionee exercises, but the optionee need not buy.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.6",
+  "reviewed": false
+ },
+ {
+  "id": "N4-014",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Seller Sam assigns his purchase contract to Dee, and everyone agrees in writing that Dee replaces Sam and Sam is released from all liability. This is a:",
+  "choices": [
+   "Novation",
+   "Rescission",
+   "Ratification",
+   "Simple assignment"
+  ],
+  "answer": 0,
+  "why": "A novation substitutes a new party and releases the original party; a simple assignment does not release the assignor.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.C.3",
+  "reviewed": false
+ },
+ {
+  "id": "N4-015",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "The seller refuses to close on a unique property after a valid contract. Which remedy would the buyer most likely seek?",
+  "choices": [
+   "Specific performance",
+   "Novation",
+   "Reformation",
+   "Rescission by the seller"
+  ],
+  "answer": 0,
+  "why": "Because every parcel is unique, courts may order specific performance requiring the seller to convey.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.5",
+  "reviewed": false
+ },
+ {
+  "id": "N4-016",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A contract says the seller's sole remedy if the buyer defaults is to keep the earnest money. This clause is:",
+  "choices": [
+   "An escalation clause",
+   "A lis pendens",
+   "A contingency",
+   "A liquidated damages provision"
+  ],
+  "answer": 3,
+  "why": "Pre-agreed damages for default, often the earnest money, are liquidated damages.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.2",
+  "reviewed": false
+ },
+ {
+  "id": "N4-017",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An agent holds the client's earnest money check for a week before turning it over to the broker. Which fiduciary duty is most directly at issue?",
+  "choices": [
+   "Confidentiality",
+   "Obedience",
+   "Disclosure",
+   "Accounting"
+  ],
+  "answer": 3,
+  "why": "Accounting requires prompt and proper handling of money or property of the client.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.G; Ala. Code § 34-27-84(a)(4)",
+  "reviewed": false
+ },
+ {
+  "id": "N4-018",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A broker lists a house without the owner's authority. When the owner learns of it, she accepts the benefit of a sale and does not object. The agency was created by:",
+  "choices": [
+   "Express agreement",
+   "Ratification",
+   "Estoppel only",
+   "Operation of law"
+  ],
+  "answer": 1,
+  "why": "Ratification occurs when a principal approves an unauthorized act after the fact.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.F",
+  "reviewed": false
+ },
+ {
+  "id": "N4-019",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A listing agent is the seller's agent. The seller dies during the listing term. In general, the agency:",
+  "choices": [
+   "Converts to an open listing",
+   "Continues with the heirs",
+   "Terminates by operation of law",
+   "Must be completed by the broker"
+  ],
+  "answer": 2,
+  "why": "Death of the principal generally terminates the agency relationship by operation of law.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.F",
+  "reviewed": false
+ },
+ {
+  "id": "N4-020",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer's agent secretly accepts $1,000 from the builder for steering her client to a home. This breaches the duty of:",
+  "choices": [
+   "Reasonable care",
+   "Loyalty",
+   "Reasonable skill",
+   "Obedience"
+  ],
+  "answer": 1,
+  "why": "Taking a secret payment from a third party puts the agent's interests ahead of the client's.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.G; Ala. Code § 34-27-85(a)(1)",
+  "reviewed": false
+ },
+ {
+  "id": "N4-021",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Under an open listing, Broker A shows a buyer the house. The buyer later buys directly from the owner using A's information. Is A likely owed a commission?",
+  "choices": [
+   "No, since open listings pay only the first to close",
+   "No, since the owner sold it",
+   "Yes, if A was the procuring cause of the sale",
+   "Only if the buyer signed an agency agreement"
+  ],
+  "answer": 2,
+  "why": "The broker whose efforts set in motion the chain of events that produce the sale is the procuring cause.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.B.1.b",
+  "reviewed": false
+ },
+ {
+  "id": "N4-022",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "For an option contract to bind the owner to keep the offer open, it must be supported by:",
+  "choices": [
+   "Consideration paid for the option",
+   "Recording",
+   "A broker's signature",
+   "A survey"
+  ],
+  "answer": 0,
+  "why": "Option consideration makes the owner's promise to hold the offer open enforceable.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.6",
+  "reviewed": false
+ },
+ {
+  "id": "N4-023",
+  "section": "national",
+  "topic": "N4",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Under an installment (land) contract, the buyer typically holds:",
+  "choices": [
+   "A life estate",
+   "Equitable title while the seller keeps legal title until paid",
+   "No interest",
+   "Legal title immediately"
+  ],
+  "answer": 1,
+  "why": "The buyer gets possession and equitable title; the seller generally keeps legal title until the contract is paid.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) IV.D.6",
+  "reviewed": false
+ },
+ {
+  "id": "N5-009",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A landlord has a no-pets policy. A tenant with a disability needs an assistance animal. The landlord must:",
+  "choices": [
+   "Raise the deposit",
+   "Enforce the policy",
+   "Consider a reasonable accommodation to the policy",
+   "Terminate the lease"
+  ],
+  "answer": 2,
+  "why": "The Fair Housing Act requires reasonable accommodations in rules and policies for persons with disabilities.",
+  "source": "General real estate principle; Fair Housing Act, 42 U.S.C. § 3604(f)(3)(B)",
+  "reviewed": false
+ },
+ {
+  "id": "N5-010",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Housing for older persons may lawfully exclude families with children if it is occupied solely by persons 62 or older, or if:",
+  "choices": [
+   "Any unit has a senior",
+   "Half the units have a person 50 or older",
+   "It is owned by a nonprofit",
+   "At least 80 percent of occupied units have a person 55 or older and it shows intent to serve 55+"
+  ],
+  "answer": 3,
+  "why": "The 55-and-older exemption needs 80 percent occupancy by a person 55 or older, published policies and age verification.",
+  "source": "General real estate principle; Fair Housing Act, 42 U.S.C. § 3607(b)(2)",
+  "reviewed": false
+ },
+ {
+  "id": "N5-011",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A rental ad reads: 'Quiet building, perfect for young professionals, no kids.' This ad:",
+  "choices": [
+   "Is allowed if the owner lives there",
+   "Is allowed for buildings under 4 units",
+   "Is fine because it describes the building",
+   "Violates fair housing law by indicating a preference based on familial status"
+  ],
+  "answer": 3,
+  "why": "Ads may not indicate a preference or limitation based on a protected class, including familial status.",
+  "source": "General real estate principle; Fair Housing Act, 42 U.S.C. § 3604(c)",
+  "reviewed": false
+ },
+ {
+  "id": "N5-012",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A property manager's primary duty to the owner is best described as:",
+  "choices": [
+   "Buying supplies at cost",
+   "Setting rent without owner input",
+   "Carrying out the management agreement to meet the owner's goals, including net operating income",
+   "Maximizing the tenants' comfort"
+  ],
+  "answer": 2,
+  "why": "The manager is the owner's agent and must pursue the owner's objectives within the management agreement.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.B.3",
+  "reviewed": false
+ },
+ {
+  "id": "N5-013",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Two large brokerages agree not to cooperate with a discount brokerage's listings. This is:",
+  "choices": [
+   "Fair housing steering",
+   "Legal business judgment",
+   "A group boycott, a form of illegal restraint of trade",
+   "Legal if in writing"
+  ],
+  "answer": 2,
+  "why": "Competitors agreeing to exclude another competitor is a group boycott, a per se antitrust violation.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.D; 15 U.S.C. § 1",
+  "reviewed": false
+ },
+ {
+  "id": "N5-014",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A licensee who is not a member of the National Association of REALTORS® may:",
+  "choices": [
+   "Use the REALTOR® title",
+   "Use it with a broker's permission",
+   "Not call himself or herself a REALTOR®",
+   "Use it in Alabama only"
+  ],
+  "answer": 2,
+  "why": "REALTOR® is a registered membership mark; only NAR members may use it.",
+  "source": "General real estate principle; NAR membership mark policy",
+  "reviewed": false
+ },
+ {
+  "id": "N5-015",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A broker uses $3,000 from a client's escrow to cover personal expenses and plans to repay it next month. This is:",
+  "choices": [
+   "A fiduciary advance",
+   "A permitted short-term loan",
+   "Commingling only",
+   "Conversion of the client's funds"
+  ],
+  "answer": 3,
+  "why": "Using another's money for one's own purposes is conversion, a more serious breach than commingling.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) V.B.3; Ala. Code § 34-27-36(b)(8)",
+  "reviewed": false
+ },
+ {
+  "id": "N5-016",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A lender refuses to make loans in a neighborhood because of the racial makeup of its residents. This is:",
+  "choices": [
+   "Blockbusting",
+   "Steering",
+   "Redlining",
+   "Puffing"
+  ],
+  "answer": 2,
+  "why": "Redlining is denying credit or insurance to an area because of the characteristics of the people who live there.",
+  "source": "General real estate principle; 42 U.S.C. § 3605",
+  "reviewed": false
+ },
+ {
+  "id": "N5-017",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An owner sells her third single-family house without a broker or discriminatory ads, and refuses a buyer because of religion. If she instead lists with a broker, what changes?",
+  "choices": [
+   "The exemption widens",
+   "The broker may discriminate",
+   "Nothing; she is always exempt",
+   "The owner's exemption is lost when a broker is used, so the Act applies"
+  ],
+  "answer": 3,
+  "why": "The limited owner exemption does not apply when a real estate broker or agent is used, or with discriminatory ads.",
+  "source": "General real estate principle; Fair Housing Act, 42 U.S.C. § 3603(b)(1)",
+  "reviewed": false
+ },
+ {
+  "id": "N5-018",
+  "section": "national",
+  "topic": "N5",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A Fair Housing complaint may be filed with HUD within how long of the alleged discriminatory act?",
+  "choices": [
+   "1 year",
+   "5 years",
+   "30 days",
+   "6 months"
+  ],
+  "answer": 0,
+  "why": "HUD complaints must be filed within one year; a private civil suit may be filed within two years.",
+  "source": "General real estate principle; Fair Housing Act, 42 U.S.C. §§ 3610(a)(1)(A)(i), 3613(a)(1)(A)",
+  "reviewed": false
+ },
+ {
+  "id": "N6-007",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Sellers and agents must keep a signed lead-based paint disclosure for at least:",
+  "choices": [
+   "5 years",
+   "3 years",
+   "1 year",
+   "10 years"
+  ],
+  "answer": 1,
+  "why": "The lead disclosure records must be kept for three years from the sale or lease start.",
+  "source": "General real estate principle; 40 CFR § 745.113(c); 24 CFR § 35.92(c)",
+  "reviewed": false
+ },
+ {
+  "id": "N6-008",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "The seller of a 1960 house never gave the lead pamphlet or disclosure, and the listing agent knows. Who is responsible?",
+  "choices": [
+   "The lender",
+   "Only the seller",
+   "The agent is also responsible unless he or she ensures compliance",
+   "Only the buyer"
+  ],
+  "answer": 2,
+  "why": "Agents must ensure compliance and may be liable if the disclosure requirements are not met.",
+  "source": "General real estate principle; 40 CFR § 745.115",
+  "reviewed": false
+ },
+ {
+  "id": "N6-009",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Which pre-1978 housing is exempt from the federal lead-based paint disclosure rule?",
+  "choices": [
+   "A zero-bedroom efficiency (studio) unit",
+   "A single-family home",
+   "A duplex",
+   "A townhouse"
+  ],
+  "answer": 0,
+  "why": "Zero-bedroom dwellings, such as efficiencies, are exempt; so are foreclosure sales and housing certified lead-free.",
+  "source": "General real estate principle; 40 CFR § 745.101",
+  "reviewed": false
+ },
+ {
+  "id": "N6-010",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A Phase I environmental site assessment typically includes:",
+  "choices": [
+   "Soil borings and lab testing",
+   "A closing disclosure",
+   "Remediation",
+   "Records review, site visit and interviews, without sampling"
+  ],
+  "answer": 3,
+  "why": "Phase I is non-invasive: historical records, a visual inspection and interviews. Sampling is Phase II.",
+  "source": "General real estate principle; ASTM E1527; 40 CFR Part 312",
+  "reviewed": false
+ },
+ {
+  "id": "N6-011",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A buyer wants to qualify for CERCLA's innocent landowner protection. What must the buyer do before purchase?",
+  "choices": [
+   "Pay a deposit",
+   "Conduct all appropriate inquiries into prior ownership and use, commonly a Phase I assessment",
+   "Record an affidavit",
+   "Nothing"
+  ],
+  "answer": 1,
+  "why": "All appropriate inquiries before acquisition are a requirement for liability defenses under CERCLA.",
+  "source": "General real estate principle; 42 U.S.C. § 9601(35); 40 CFR Part 312",
+  "reviewed": false
+ },
+ {
+  "id": "N6-012",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The most effective primary control for household mold is:",
+  "choices": [
+   "Controlling moisture",
+   "Painting over it",
+   "Raising the heat",
+   "Opening windows once a year"
+  ],
+  "answer": 0,
+  "why": "Mold needs moisture; fix the water source and dry materials quickly.",
+  "source": "General real estate principle; U.S. EPA, A Brief Guide to Mold, Moisture and Your Home",
+  "reviewed": false
+ },
+ {
+  "id": "N6-013",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "EPA recommends fixing a home when radon is at or above:",
+  "choices": [
+   "2 pCi/L",
+   "10 pCi/L",
+   "1 pCi/L",
+   "4 pCi/L"
+  ],
+  "answer": 3,
+  "why": "EPA's action level is 4 picocuries per liter, and it advises considering action between 2 and 4.",
+  "source": "General real estate principle; U.S. EPA, A Citizen's Guide to Radon",
+  "reviewed": false
+ },
+ {
+  "id": "N6-014",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A property in a 100-year floodplain has what annual chance of flooding?",
+  "choices": [
+   "10 percent",
+   "0.1 percent",
+   "100 percent",
+   "1 percent"
+  ],
+  "answer": 3,
+  "why": "The 100-year flood has a 1 percent chance of occurring in any year; it is the basis of the special flood hazard area.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VI.B.e; FEMA",
+  "reviewed": false
+ },
+ {
+  "id": "N6-015",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A buyer plans to fill a wetland to build. What federal approval is typically needed?",
+  "choices": [
+   "A HUD permit",
+   "None for private land",
+   "A Clean Water Act Section 404 permit from the Army Corps of Engineers",
+   "A FEMA flood map revision only"
+  ],
+  "answer": 2,
+  "why": "Discharging fill into jurisdictional wetlands generally requires a Section 404 permit.",
+  "source": "General real estate principle; 33 U.S.C. § 1344",
+  "reviewed": false
+ },
+ {
+  "id": "N6-016",
+  "section": "national",
+  "topic": "N6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "In Alabama, a property condition disclosure form for a used home is:",
+  "choices": [
+   "Not required by state statute; common forms are voluntary",
+   "Required only if the buyer is a veteran",
+   "Required for all brokers to prepare",
+   "Required by statute for every sale"
+  ],
+  "answer": 0,
+  "why": "Alabama is caveat emptor for used homes; the Alabama REALTORS® form is voluntary, though known latent defects must not be concealed.",
+  "source": "Alabama REALTORS® Property Condition Disclosure Form (use is voluntary); Moore v. Prudential, 849 So. 2d 914 (Ala. 2002); Ala. Code § 34-27-36(b)(3)",
+  "reviewed": false
+ },
+ {
+  "id": "N7-007",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "The document that is the borrower's promise to repay a loan is the:",
+  "choices": [
+   "Promissory note",
+   "Mortgage",
+   "Deed",
+   "Title policy"
+  ],
+  "answer": 0,
+  "why": "The note is the evidence of the debt; the mortgage secures it with the property.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VII.A",
+  "reviewed": false
+ },
+ {
+  "id": "N7-008",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A buyer offers $250,000 for a home that appraises at $240,000 and borrows $216,000. What is the loan-to-value ratio?",
+  "choices": [
+   "90%",
+   "86%",
+   "86.4%",
+   "94%"
+  ],
+  "answer": 0,
+  "why": "LTV uses the lesser of price or appraised value: $216,000 / $240,000 = 90%.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VII.A",
+  "reviewed": false
+ },
+ {
+  "id": "N7-009",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "Under the Homeowners Protection Act, PMI on a conventional loan must automatically terminate when the loan balance is scheduled to reach what percent of the original value?",
+  "choices": [
+   "78%",
+   "70%",
+   "80%",
+   "75%"
+  ],
+  "answer": 0,
+  "why": "Automatic termination is at 78% of original value if the borrower is current; the borrower may request cancellation at 80%.",
+  "source": "General real estate principle; 12 U.S.C. § 4902",
+  "reviewed": false
+ },
+ {
+  "id": "N7-010",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Who does FHA mortgage insurance protect?",
+  "choices": [
+   "The lender",
+   "The appraiser",
+   "The seller",
+   "The borrower"
+  ],
+  "answer": 0,
+  "why": "FHA insurance, paid for by the borrower through mortgage insurance premiums, protects the lender against default.",
+  "source": "General real estate principle; 12 U.S.C. § 1709",
+  "reviewed": false
+ },
+ {
+  "id": "N7-011",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Under ability-to-repay rules, a lender making a residential mortgage must:",
+  "choices": [
+   "Skip income checks for insured loans",
+   "Verify the appraisal twice",
+   "Make a reasonable, good-faith determination that the borrower can repay",
+   "Only check credit scores"
+  ],
+  "answer": 2,
+  "why": "Regulation Z requires a reasonable and good-faith determination of ability to repay based on verified information.",
+  "source": "General real estate principle; 12 CFR § 1026.43",
+  "reviewed": false
+ },
+ {
+  "id": "N7-012",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An ad for a home loan states the down payment amount. Under Regulation Z, this 'trigger term' means the ad must also disclose:",
+  "choices": [
+   "The lender's profit",
+   "The seller's name",
+   "Other required terms such as the APR and repayment terms",
+   "Nothing more"
+  ],
+  "answer": 2,
+  "why": "Stating certain terms, such as a down payment amount, triggers additional required disclosures.",
+  "source": "General real estate principle; 12 CFR § 1026.24(d)",
+  "reviewed": false
+ },
+ {
+  "id": "N7-013",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A borrower refinancing a primary residence with a new lender generally has a right to rescind within:",
+  "choices": [
+   "24 hours",
+   "7 days",
+   "3 business days",
+   "30 days"
+  ],
+  "answer": 2,
+  "why": "The right of rescission lasts 3 business days; it does not apply to purchase-money loans.",
+  "source": "General real estate principle; 12 CFR § 1026.23",
+  "reviewed": false
+ },
+ {
+  "id": "N7-014",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "In a level-payment, fully amortized loan, how does the split of each payment change over time?",
+  "choices": [
+   "The split is constant",
+   "Principal stops after 10 years",
+   "More goes to interest",
+   "More goes to principal and less to interest"
+  ],
+  "answer": 3,
+  "why": "Interest is charged on the declining balance, so the principal share of each payment grows.",
+  "source": "General real estate principle; Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026) VII.A",
+  "reviewed": false
+ },
+ {
+  "id": "N7-015",
+  "section": "national",
+  "topic": "N7",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A foreclosed Alabama owner-occupied home with a homestead exemption: within how long after the sale may the owner redeem?",
+  "choices": [
+   "3 years",
+   "30 days",
+   "180 days",
+   "1 year in all cases"
+  ],
+  "answer": 2,
+  "why": "For residential property with a homestead exemption claimed that tax year, redemption is within 180 days (never later than one year), versus one year for other property.",
+  "source": "Ala. Code § 6-5-248(b), (h)",
+  "reviewed": false
+ },
+ {
+  "id": "N8-009",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "The seller collected $1,500 rent for a 30-day month. The sale closes on the 11th and the buyer owns the day of closing. What is the credit to the buyer?",
+  "choices": [
+   "$500",
+   "$1,000",
+   "$1,500",
+   "$1,050"
+  ],
+  "answer": 1,
+  "why": "Buyer owns days 11-30 = 20 days; $1,500 / 30 x 20 = $1,000 credit to the buyer.",
+  "source": "Math; proration method per Pearson VUE handbook math notes (question states 30-day month and who owns closing day)",
+  "reviewed": false
+ },
+ {
+  "id": "N8-010",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "What is the first month's interest on a $200,000 loan at 6% annual interest?",
+  "choices": [
+   "$1,000",
+   "$1,200",
+   "$12,000",
+   "$600"
+  ],
+  "answer": 0,
+  "why": "$200,000 x 0.06 = $12,000 per year; / 12 = $1,000.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-011",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A property is worth $360,000 after a 20% increase in value. What was it worth before?",
+  "choices": [
+   "$288,000",
+   "$300,000",
+   "$432,000",
+   "$320,000"
+  ],
+  "answer": 1,
+  "why": "Original x 1.20 = $360,000, so original = $300,000.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "N8-012",
+  "section": "national",
+  "topic": "N8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A broker earned a $9,000 commission at 4.5%. What was the sale price?",
+  "choices": [
+   "$202,500",
+   "$180,000",
+   "$200,000",
+   "$405,000"
+  ],
+  "answer": 2,
+  "why": "$9,000 / 0.045 = $200,000.",
+  "source": "Math",
+  "reviewed": false
+ },
+ {
+  "id": "S10-014",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A salesperson obtained her license by listing a false prior employer on the application. This is:",
+  "choices": [
+   "A matter only for the testing company",
+   "A prohibited act: procuring a license by fraud, misrepresentation or a material misstatement",
+   "Not a violation if she passes the exam",
+   "A violation only if she is caught within a year"
+  ],
+  "answer": 1,
+  "why": "Procuring or attempting to procure a license by fraud, misrepresentation, deceit or material misstatement is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(1)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-015",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A licensee sells his own home and lies about a known roof problem. Does license law apply?",
+  "choices": [
+   "Only if the buyer is a client",
+   "No; it applies only to clients' property",
+   "Only if he uses the MLS",
+   "Yes; dishonesty in selling property of his own, or of a spouse, child or parent, is a violation"
+  ],
+  "answer": 3,
+  "why": "Misrepresentation or dishonest acts in selling, buying, trading or renting the licensee's own property (or a spouse's, child's or parent's) are violations.",
+  "source": "Ala. Code § 34-27-36(b)(2)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-016",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An agent tells a buyer, 'I guarantee this house will be worth 30 percent more in two years.' This is most clearly:",
+  "choices": [
+   "Permissible opinion",
+   "A net listing",
+   "A false promise likely to induce a contract",
+   "A required disclosure"
+  ],
+  "answer": 2,
+  "why": "Making false promises of a character likely to influence or induce a person to contract is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(4)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-017",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An ad for a home says 'Rated #1 School District, no flood risk' when neither is true. Which standard applies?",
+  "choices": [
+   "Only fair housing",
+   "Only the MLS rules",
+   "Ads are exempt if the owner approves",
+   "Advertising that deceives or tends to create a misleading impression is prohibited"
+  ],
+  "answer": 3,
+  "why": "Publishing any advertisement that deceives or is likely to deceive, or tends to create a misleading impression, is a violation.",
+  "source": "Ala. Code § 34-27-36(b)(6)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-018",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A licensee deposits a buyer's earnest money in his company operating account. Which violation is clearest?",
+  "choices": [
+   "Blind ad",
+   "Net listing",
+   "Failing to account for, or commingling, money belonging to others",
+   "Inducing breach"
+  ],
+  "answer": 2,
+  "why": "Commingling money belonging to others with the licensee's own funds is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(8)a",
+  "reviewed": false
+ },
+ {
+  "id": "S10-019",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "After a buyer signs a purchase contract, the agent never gives the buyer a copy. This violates the duty to:",
+  "choices": [
+   "Send it to the Commission",
+   "Give a copy of each listing, contract, lease and other document to each party executing it with reasonable promptness",
+   "Notarize it",
+   "Record the contract"
+  ],
+  "answer": 1,
+  "why": "Failing to voluntarily furnish each party a copy of each document they sign with reasonable promptness is a violation.",
+  "source": "Ala. Code § 34-27-36(b)(10)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-020",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A broker lets an unlicensed assistant negotiate price and write contract terms with buyers. Which provision is most directly violated?",
+  "choices": [
+   "Establishing an association with an unlicensed person expected or required to act as a licensee",
+   "Failing to display the sign",
+   "Blind advertising",
+   "Net listing"
+  ],
+  "answer": 0,
+  "why": "Associating with an unlicensed person who is expected or required to act as a licensee, or helping circumvent the chapter, is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(16)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-021",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An agent and buyer sign a side letter showing a higher purchase price than the real price to help the buyer get a larger loan. This is:",
+  "choices": [
+   "Legal if the lender approves",
+   "Permitted for investors",
+   "Misrepresenting or failing to disclose to a lender the true terms of a sale",
+   "A violation only if the loan fails"
+  ],
+  "answer": 2,
+  "why": "Misrepresenting or failing to disclose to any lender or interested party the true terms of a sale is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(20)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-022",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Which is a ground for discipline under license law?",
+  "choices": [
+   "A late CE reminder",
+   "A lawful commission dispute",
+   "A parking ticket",
+   "A guilty or nolo contendere plea to, or conviction of, a felony or a crime involving moral turpitude"
+  ],
+  "answer": 3,
+  "why": "A plea of guilty or nolo contendere to, or a finding or conviction of, a felony or crime of moral turpitude is a listed ground.",
+  "source": "Ala. Code § 34-27-36(b)(22)a",
+  "reviewed": false
+ },
+ {
+  "id": "S10-023",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A court enters a final money judgment against a licensee for an act in his real estate business. Under license law this:",
+  "choices": [
+   "Is a ground for discipline",
+   "Applies only to brokers",
+   "Cancels all listings",
+   "Has no effect"
+  ],
+  "answer": 0,
+  "why": "A final money judgment resulting from an act or omission in the pursuit of the licensee's real estate business is a listed ground.",
+  "source": "Ala. Code § 34-27-36(b)(22)b",
+  "reviewed": false
+ },
+ {
+  "id": "S10-024",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A licensee carelessly leaves a required addendum out of a contract, causing the buyer a loss. Which provision best fits?",
+  "choices": [
+   "Blind advertising",
+   "Rebates",
+   "Acting negligently or incompetently in performing an act requiring a license",
+   "Net listing"
+  ],
+  "answer": 2,
+  "why": "Negligent or incompetent performance of licensed acts is a listed violation.",
+  "source": "Ala. Code § 34-27-36(b)(26)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-025",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An AREC auditor demands the file for a closed transaction and the broker refuses. This is:",
+  "choices": [
+   "Allowed with a lawyer present",
+   "Allowed after 90 days",
+   "A violation: failing or refusing on demand to produce a document, book or record for the Commission",
+   "Allowed for closed files"
+  ],
+  "answer": 2,
+  "why": "Failing or refusing on demand to produce a record concerning a transaction for Commission inspection is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(27)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-026",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A licensee under investigation ignores the Commission's written requests for information for months. This is:",
+  "choices": [
+   "Not a violation until a hearing",
+   "Permitted if a lawyer is hired",
+   "A violation: failing within a reasonable time to provide requested information",
+   "A violation only for brokers"
+  ],
+  "answer": 2,
+  "why": "Failing within a reasonable time to provide information requested during an investigation or after a formal complaint is a violation.",
+  "source": "Ala. Code § 34-27-36(b)(28)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-027",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A seller demands the return of a signed document the licensee holds, and the licensee refuses without cause. This is:",
+  "choices": [
+   "A fair housing violation",
+   "A violation: failing without cause to surrender, on demand, a document to its rightful owner",
+   "Only a civil matter",
+   "Acceptable until closing"
+  ],
+  "answer": 1,
+  "why": "Failing without cause to surrender a document or instrument to the rightful owner on demand is prohibited.",
+  "source": "Ala. Code § 34-27-36(b)(29)",
+  "reviewed": false
+ },
+ {
+  "id": "S10-028",
+  "section": "state",
+  "topic": "S10",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A listing agreement says it renews automatically for another 90 days unless the seller cancels in writing. Under AREC rules:",
+  "choices": [
+   "It is allowed if bolded",
+   "Listing contracts shall contain no provision for automatic extensions",
+   "That is a normal clause",
+   "Only residential listings are covered"
+  ],
+  "answer": 1,
+  "why": "Rule 790-X-3-.05 prohibits automatic extension provisions in listing contracts.",
+  "source": "Ala. Admin. Code r. 790-X-3-.05; Ala. Code § 34-27-36(b)(18)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-008",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A broker licensed in Georgia moves to Alabama. To get a reciprocal broker license, besides the certificate of licensure, she must:",
+  "choices": [
+   "Wait 24 months",
+   "Complete a 60-hour prelicense course",
+   "Take the full national exam again",
+   "Complete at least six hours of Commission-approved Alabama real estate coursework and pass the Alabama written exam"
+  ],
+  "answer": 3,
+  "why": "Reciprocal applicants show six approved hours of Alabama coursework and pass the Commission's Alabama exam instead of the full exam.",
+  "source": "Ala. Code § 34-27-32(c)(1); Pearson VUE AL Candidate Handbook #093300 (Reciprocal applicants)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-009",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "An applicant's real estate license was revoked in another state 18 months before applying in Alabama. Result?",
+  "choices": [
+   "Eligible",
+   "Eligible after a fine",
+   "Not eligible unless more than two years have passed (and then only with the commissioners' approval)",
+   "Eligible with a letter of reference"
+  ],
+  "answer": 2,
+  "why": "An applicant must not have been revoked in any state within two years; beyond two years, commissioner approval is required.",
+  "source": "Ala. Code § 34-27-32(a)(3)",
+  "reviewed": false
+ },
+ {
+  "id": "S2-010",
+  "section": "state",
+  "topic": "S2",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "Before issuing a license, the Commission requires:",
+  "choices": [
+   "State and national criminal history background checks",
+   "A bond",
+   "A character reference only",
+   "A credit report"
+  ],
+  "answer": 0,
+  "why": "Both state and national criminal history checks, with fingerprints, are required.",
+  "source": "Ala. Code § 34-27-32(m)",
+  "reviewed": false
+ },
+ {
+  "id": "S4-009",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A company keeps a sales office inside a condominium complex, staffed by licensees who show units; unlicensed staff only do clerical work. Is a branch office license needed?",
+  "choices": [
+   "No, if the stated conditions are met, including confining activity to that complex",
+   "Yes, always",
+   "Only if there is a sign",
+   "Only for rentals"
+  ],
+  "answer": 0,
+  "why": "An on-site condominium office is not a branch if licensed persons conduct licensed activity and activity is confined to that complex.",
+  "source": "Ala. Admin. Code r. 790-X-2-.24",
+  "reviewed": false
+ },
+ {
+  "id": "S4-010",
+  "section": "state",
+  "topic": "S4",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A broker is qualifying broker for two companies at the same address. How many licenses must he hold?",
+  "choices": [
+   "Three",
+   "A separate license for each firm he represents as qualifying broker",
+   "Only one with a letter",
+   "One for both"
+  ],
+  "answer": 1,
+  "why": "A broker holds a separate license for each firm he represents as qualifying broker.",
+  "source": "Ala. Admin. Code r. 790-X-2-.04(5); Ala. Code § 34-27-32(i)",
+  "reviewed": false
+ },
+ {
+  "id": "S6-006",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "An office inspection is announced by AREC staff. The qualifying broker must make available records including:",
+  "choices": [
+   "Pending and closed transaction files, the RECAD office policy and recent trust account bank statements and reconciliations",
+   "Personal tax returns",
+   "Marketing plans",
+   "Only closed files"
+  ],
+  "answer": 0,
+  "why": "The rule lists the RECAD office policy, transaction files, trust account statements for the past six months, reconciliations and ledgers.",
+  "source": "Ala. Admin. Code r. 790-X-3-.09",
+  "reviewed": false
+ },
+ {
+  "id": "S6-007",
+  "section": "state",
+  "topic": "S6",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "The executive director issues a cease and desist order to an unlicensed person. When does the order become final?",
+  "choices": [
+   "Only after court review",
+   "30 days",
+   "Immediately",
+   "15 days after service, unless the accused requests a hearing"
+  ],
+  "answer": 3,
+  "why": "The order becomes final 15 days after service unless a hearing is requested.",
+  "source": "Ala. Code § 34-27-36(d)(1)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-009",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "Two licensees at the same company are designated single agents for a buyer and a seller. Is the qualifying broker assumed to know the confidential information of both clients?",
+  "choices": [
+   "No; neither the qualifying broker, the designated agents nor other licensees are assumed to have knowledge of another party's information",
+   "Yes, if in the same office",
+   "Yes",
+   "Only the seller's"
+  ],
+  "answer": 0,
+  "why": "A designated single agent is not a dual agent, and no one in the company is assumed to know the other party's confidences.",
+  "source": "Ala. Code § 34-27-82(g)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-010",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "A transaction facilitator's duties to the parties are limited to those in which Alabama section?",
+  "choices": [
+   "34-27-8",
+   "34-27-36",
+   "34-27-31",
+   "34-27-84"
+  ],
+  "answer": 3,
+  "why": "When serving as a transaction facilitator, the licensee's duties are those listed in § 34-27-84.",
+  "source": "Ala. Code § 34-27-82(f)",
+  "reviewed": false
+ },
+ {
+  "id": "S9-011",
+  "section": "state",
+  "topic": "S9",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A licensee receives a buyer's written offer. What does the law require about presenting it?",
+  "choices": [
+   "Present only with the buyer's consent",
+   "Present only the best offers",
+   "Present all written offers in a timely and truthful manner",
+   "Present only after 24 hours"
+  ],
+  "answer": 2,
+  "why": "When assisting in negotiation, licensees must present all written offers timely and truthfully.",
+  "source": "Ala. Code § 34-27-84(a)(5)",
+  "reviewed": false
+ },
+ {
+  "id": "S3-005",
+  "section": "state",
+  "topic": "S3",
+  "difficulty": 1,
+  "cognitive": "knowledge",
+  "stem": "How is an inactive license renewed?",
+  "choices": [
+   "Only by reapplication",
+   "By a letter to the broker",
+   "In the same manner as an active license",
+   "It need not be renewed"
+  ],
+  "answer": 2,
+  "why": "An inactive license must be renewed in the same manner as an active license.",
+  "source": "Ala. Code § 34-27-35(i)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-007",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 2,
+  "cognitive": "application",
+  "stem": "A qualifying broker is replaced by a successor broker who will provide the owner's services. What must the first broker do with held trust funds?",
+  "choices": [
+   "Provide a complete accounting and transfer the funds to the successor",
+   "Deposit with AREC",
+   "Keep them",
+   "Disburse to the owner in cash"
+  ],
+  "answer": 0,
+  "why": "The first broker must give a complete accounting and transfer the funds to the successor broker.",
+  "source": "Ala. Admin. Code r. 790-X-3-.03(4)",
+  "reviewed": false
+ },
+ {
+  "id": "S8-008",
+  "section": "state",
+  "topic": "S8",
+  "difficulty": 3,
+  "cognitive": "analysis",
+  "stem": "A landlord ends a property management agreement. Within what time must the qualifying broker provide an accounting of security deposits and related trust funds to the landlord or new manager?",
+  "choices": [
+   "90 days",
+   "30 days",
+   "24 hours",
+   "7 business days of the termination effective date"
+  ],
+  "answer": 3,
+  "why": "The accounting, with payment of funds, is due within seven business days of the management termination effective date.",
+  "source": "Ala. Admin. Code r. 790-X-3-.03(6)(c)",
+  "reviewed": false
+ }
+]

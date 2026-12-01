@@ -1,0 +1,178 @@
+[
+ {
+  "id": "N1",
+  "section": "national",
+  "name": "Real Property Characteristics, Legal Descriptions, and Property Use",
+  "examItems": 10,
+  "cognitive": {
+   "knowledge": 2,
+   "application": 5,
+   "analysis": 3
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N2",
+  "section": "national",
+  "name": "Forms of Ownership, Transfer, and Recording of Title",
+  "examItems": 8,
+  "cognitive": {
+   "knowledge": 2,
+   "application": 3,
+   "analysis": 3
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N3",
+  "section": "national",
+  "name": "Property Value and Appraisal",
+  "examItems": 10,
+  "cognitive": {
+   "knowledge": 2,
+   "application": 4,
+   "analysis": 4
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N4",
+  "section": "national",
+  "name": "Real Estate Contracts and Agency",
+  "examItems": 15,
+  "cognitive": {
+   "knowledge": 3,
+   "application": 6,
+   "analysis": 6
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N5",
+  "section": "national",
+  "name": "Real Estate Practice",
+  "examItems": 12,
+  "cognitive": {
+   "knowledge": 5,
+   "application": 5,
+   "analysis": 2
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N6",
+  "section": "national",
+  "name": "Property Disclosures and Environmental Issues",
+  "examItems": 9,
+  "cognitive": {
+   "knowledge": 4,
+   "application": 3,
+   "analysis": 2
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N7",
+  "section": "national",
+  "name": "Financing and Settlement",
+  "examItems": 8,
+  "cognitive": {
+   "knowledge": 3,
+   "application": 3,
+   "analysis": 2
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "N8",
+  "section": "national",
+  "name": "Real Estate Math Calculations",
+  "examItems": 8,
+  "cognitive": {
+   "knowledge": 0,
+   "application": 3,
+   "analysis": 5
+  },
+  "outline": "Pearson VUE National/General Content Outline for Brokers, eff. Apr 1, 2025 (pub. #093301, 02/2026)"
+ },
+ {
+  "id": "S1",
+  "section": "state",
+  "name": "Purpose of License Law, Rules and Regulation, and Role of Commission",
+  "examItems": 0,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S2",
+  "section": "state",
+  "name": "Licensing Requirements",
+  "examItems": 6,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S3",
+  "section": "state",
+  "name": "License Status",
+  "examItems": 2,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S4",
+  "section": "state",
+  "name": "Broker Licenses, Company Licenses, and Place of Business",
+  "examItems": 6,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S5",
+  "section": "state",
+  "name": "Recovery Fund",
+  "examItems": 1,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S6",
+  "section": "state",
+  "name": "Disciplinary Actions and Process",
+  "examItems": 3,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S7",
+  "section": "state",
+  "name": "Estimated Closing Statement",
+  "examItems": 2,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S8",
+  "section": "state",
+  "name": "Trust Funds",
+  "examItems": 3,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S9",
+  "section": "state",
+  "name": "RECAD",
+  "examItems": 5,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ },
+ {
+  "id": "S10",
+  "section": "state",
+  "name": "Violations Which May Result in Disciplinary Actions",
+  "examItems": 12,
+  "cognitive": null,
+  "outline": "Pearson VUE Alabama State Content Outline for Salespersons and Brokers, eff. Feb 1, 2026 (pub. #093301)"
+ }
+]

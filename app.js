@@ -37,6 +37,7 @@
     var n = qsFor(function (q) { return q.section === "national"; }).length;
     var s = qsFor(function (q) { return q.section === "state"; }).length;
     render(
+      '<p class="hello">Hi Ashley, ready to study?</p>' +
       '<section class="hero"><h1>Alabama broker exam, the high-yield version.</h1>' +
       '<p>Scannable cheat sheets, the Alabama law that changed in 2025, and quick practice by the official broker topic weights.</p>' +
       '<div class="stats"><span class="chip">National 80 q &#183; 2.5 hrs</span><span class="chip">State 40 q &#183; 1 hr</span><span class="chip">Pass: scaled 70</span></div></section>' +

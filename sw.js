@@ -2,7 +2,7 @@
    - Scope is the folder this file lives in. All URLs are resolved against the registration scope.
    - App shell and data are precached on install (versioned cache; bump VERSION when files change).
    - Pages and data: network-first, cache fallback. Icons: cache-first. Nothing cross-origin is used. */
-const VERSION = "brready-v4";
+const VERSION = "brready-v5";
 const CACHE = VERSION + "-core";
 const BASE = self.registration.scope;
 const u = (p) => new URL(p, BASE).href;

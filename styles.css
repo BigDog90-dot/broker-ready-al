@@ -23,6 +23,7 @@ h2{font-size:19px;margin:22px 0 10px;color:var(--ever)}
 h3{font-size:16px;margin:0 0 6px}
 .lede{color:var(--mute);margin:0 0 14px}
 .loading{color:var(--mute)}
+.hello{margin:0 0 10px;font-size:15px;font-weight:500;color:var(--ever)}
 .hero{background:var(--ever);color:#fff;border-radius:var(--r);padding:20px;margin-bottom:16px}
 .hero h1{color:#fff}.hero p{margin:6px 0 0;color:#D5E2E1}
 .hero .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
